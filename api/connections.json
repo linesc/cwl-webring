@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/cwl-webring",
   "did": "did:web:linesc.github.io:cwl-webring",
-  "updatedAt": "2026-12-09T01:28:54.867Z",
+  "updatedAt": "2026-12-09T01:57:23.953Z",
   "friends": [
     {
       "id": "friend-56c16b3c",
@@ -17,22 +17,12 @@
       "addedAt": "2026-10-22T13:37:44.811Z"
     }
   ],
-  "webrings": [
-    {
-      "id": "hosted-fd0be054",
-      "name": "Technology Professionals",
-      "hubUrl": "https://linesc.github.io/cwl-webring/api/rings/technology-professionals.json",
-      "description": "A ring of technology professionals in the wild",
-      "joinedAt": "2026-11-04T19:07:06.700Z",
-      "memberCount": 1,
-      "directoryUrl": "https://linesc.github.io/cwl-webring/rings/technology-professionals/"
-    }
-  ],
+  "webrings": [],
   "endorsements": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-09T01:28:54.867Z",
+    "created": "2026-12-09T01:57:23.953Z",
     "verificationMethod": "did:web:linesc.github.io:cwl-webring#key-1",
-    "signatureValue": "n6rxVq7_UhzWzuULvmrUZ0Yk8ohHG6_OzVfB0KIcobCBK9e-ajH0XZTIzPG8EMAqCfSieqGUg9stkVnKS_vkAQ"
+    "signatureValue": "H7h4G18eh59MLYbYQssjkLy7X2udo5KD57G5mIo53fsbDpiitz8eFmv3vhcg4M5z8HabWMoRC3lrNL5Vr2VWCQ"
   }
 }
