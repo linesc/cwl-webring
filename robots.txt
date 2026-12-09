@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linesc.github.io/cwl-webring/sitemap.xml

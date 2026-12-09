@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://linesc.github.io/cwl-webring/</id>
+  <title>Corey Lines</title>
+  <subtitle>Senior Quality Engineer, Web Application Developer, Sheppard of Agents</subtitle>
+  <updated>2026-12-09T01:28:54.867Z</updated>
+  <link rel="alternate" type="text/html" href="https://linesc.github.io/cwl-webring/" />
+  <link rel="self" type="application/atom+xml" href="https://linesc.github.io/cwl-webring/feed.xml" />
+  <author><name>Corey Lines</name></author>
+</feed>

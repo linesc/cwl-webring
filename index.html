@@ -3,15 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vEpssDnkWkZ1p69kXND2Xm4z4TJ+gUzg3qkDt5fJX28=' 'sha256-/MXEQPXmDjAISSoZuH7hsNCH4CMLuOBhPWPG7JCO2O8='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gb0mFKGaQX4tH+KWURhgtxqTVujvGb0ff4vJtrFZivA=' 'sha256-otLf0Jkc2kcjdYWYI8PNFSyjfWYZ6S7ZxTdWrWgMrvI='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
   <title>Corey Lines — Federated Profile &amp; Webring</title>
+  <link rel="canonical" href="https://linesc.github.io/cwl-webring/" />
+  <meta name="description" content="Senior Quality Engineer, Web Application Developer, Sheppard of Agents" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Corey Lines" />
+  <meta property="og:title" content="Corey Lines — Federated Profile &amp; Webring" />
+  <meta property="og:description" content="Senior Quality Engineer, Web Application Developer, Sheppard of Agents" />
+  <meta property="og:url" content="https://linesc.github.io/cwl-webring/" />
+  <meta property="og:image" content="https://linesc.github.io/cwl-webring/media/og/2d1e87c7e5df-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Corey Lines" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Corey Lines — Federated Profile &amp; Webring" />
+  <meta name="twitter:description" content="Senior Quality Engineer, Web Application Developer, Sheppard of Agents" />
+  <meta name="twitter:image" content="https://linesc.github.io/cwl-webring/media/og/2d1e87c7e5df-1200x630.jpg" />
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=7e64955a48f3" />
   <link rel="icon" type="image/x-icon" href="./favicon.ico?v=7e64955a48f3" />
   <link rel="apple-touch-icon" href="./favicon.png?v=7e64955a48f3" />
   <link rel="alternate" type="application/json" title="Webring Manifest" href="./api/manifest.json" />
+  <link rel="alternate" type="application/atom+xml" title="Corey Lines — Posts" href="./feed.xml" />
   <link rel="me" href="https://linesc.github.io/cwl-webring" />
-  <script>window.__WEBRING_BUNDLE__ = {"didDocument":{"@context":["https://www.w3.org/ns/did/v1","https://w3id.org/security/suites/ed25519-2020/v1"],"id":"did:web:linesc.github.io:cwl-webring","alsoKnownAs":["at://my-profile.local","https://linesc.github.io/cwl-webring"],"verificationMethod":[{"id":"did:web:linesc.github.io:cwl-webring#key-1","type":"Ed25519VerificationKey2020","controller":"did:web:linesc.github.io:cwl-webring","publicKeyPem":"-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAKfWp5g3dZbympiDeu7BZE8amqlTIH4MoWDNFcYQTZjg=\n-----END PUBLIC KEY-----\n"}],"service":[{"id":"#webring","type":"WebringProfileService","serviceEndpoint":"https://linesc.github.io/cwl-webring/api/manifest.json"},{"id":"#atproto_pds","type":"AtprotoPersonalDataServer","serviceEndpoint":"https://bsky.social"}]},"manifest":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-11-24T16:29:41.758Z","endpoints":{"did":"/.well-known/did.json","profile":"/api/profile.json","albums":"/api/albums.json","items":"/api/items.json","connections":"/api/connections.json"},"stats":{"albumCount":3,"photoCount":31,"itemCount":1,"friendCount":1,"webringCount":1},"documents":{"did":{"sha256":"e2171f054087728b5892c5475cd5fd9ba917d808911d0ecaef55fc5443ce43ca"},"profile":{"sha256":"072f2e2a291bb0a136b7ba99f9e721679a1f8d3edd571eb3e2000d61d27ae34e"},"albums":{"sha256":"d690a90df8eeecc8cf9f96c8552371af572d5b1bed4c2b22967a5ba6543b31ca"},"items":{"sha256":"fccbf748f398f8ad46ba0ef376fe15461f318b0cfd038c788a1390027357a738"},"connections":{"sha256":"a26af2b8c35c5f47466cafd5067347158d767c59f878d1e3472bda32eb43d1be"}},"proof":{"type":"Ed25519Signature2020","created":"2026-11-24T16:29:41.758Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"9s1ccSTGadvKl19e_3YqYygN8enZBeKP6cKL-5iKDbVDIrYD3KNmF0omjiAg9_m9N4STmTJW_Kt3pEjzv_W8CA"}},"profile":{"schemaVersion":"1.0.0","did":"did:web:linesc.github.io:cwl-webring","siteUrl":"https://linesc.github.io/cwl-webring","handle":"my-profile.local","displayName":"Corey Lines","tagline":"Senior Quality Engineer, Web Application Developer, Sheppard of Agents","bio":"As a Senior Quality Engineer at REDspace, I have spent over 15 years embedded within the Viacom, CBS, and Paramount+ ecosystem, helping build and validate the systems that power modern streaming.\n\nMy current focus is backend quality engineering, where I support functional and automated testing for enterprise video orchestration and packaging services. Leveraging custom Java/TestNG frameworks, I validate complex API behaviors to ensure the reliability of massive, high-visibility content delivery pipelines.\n\nOver my tenure, my role has continuously evolved alongside the media landscape, backed by technical experience in web development and complex analytics integration for major brands like Comedy Central and Nickelodeon. I thrive on adaptability, deep technical problem-solving, and ensuring the seamless delivery of world-class digital experiences.","location":"","avatarUrl":"media/profile/avatar-2d1e87c7e5df5d3dc0cb.png","bannerUrl":"https://linesc.github.io/cwl-webring/cover-image.jpeg","interests":["Technology","Web Development","Science","Sociology","Philosophy","Design","Surfing","Mountain Biking","Hiking"],"customLinks":[{"label":"My Webring Feed","url":"./cwl-webring/api/manifest.json"},{"label":"DID Identity","url":"./cwl-webring/.well-known/did.json"}],"theme":"neo-webring","appearance":{"accent":"#6366f1","font":"sans","corners":"rounded","bannerHeight":"tall"},"layout":[{"id":"text-hav51w","title":"About me","visible":true,"type":"text","options":{"markdown":"Corey is a Halifax‑based technologist with four decades of hands‑on computing experience, and has been tinkering with computers since the days when programs loaded from cassette tapes and every pixel felt like magic. \n\nThat early curiosity carried him through the C64, MS‑DOS, Windows, the rise of the web, and into a career spent building and improving digital experiences. His path blends technical depth with a socio-technical perspective, shaped by studies in **Sociology \u0026 Anthropology**, and science, technology \u0026 society at Mount Allison University.\n\nAfter completing an honors diploma in **Applied Information Technology**, Corey moved into teaching and then into front‑end development, contributing to early e‑learning platforms at Click2Learn and later at LogicBay, to work on a wide range of digital products. Since 2008, he has been part of REDspace, working across front‑end development, analytics, and quality engineering."}},{"id":"default-albums","visible":true,"type":"albums","options":{"style":"grid"}},{"id":"default-items","visible":true,"type":"items","options":{"kinds":["post","like","share","recommendation","comment"]}},{"id":"default-friends","visible":true,"type":"friends","options":{}},{"id":"default-guestbook","visible":true,"type":"guestbook","options":{}}],"atprotoHandle":"","updatedAt":"2026-11-20T16:59:52.877Z","proof":{"type":"Ed25519Signature2020","created":"2026-11-20T16:59:52.877Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"PETnYH2YEHD6sj5jH04hoREEvjJr4xE1BmTgeTLI3lEm7mX3e1x-2OOQlZbtnHkodWucgDSBvLEIfYfpMMglAw"}},"albums":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-11-04T17:21:17.454Z","albums":[{"id":"album-a087c24f","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-a087c24f","title":"Midjourney Images #1","description":"","coverUrl":"media/albums/album-a087c24f/c74ef0ffd76316c75184.thumb.png","tags":[],"photos":[{"id":"photo-0912fbbb","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-0912fbbb","url":"media/albums/album-a087c24f/c74ef0ffd76316c75184.png","thumbUrl":"media/albums/album-a087c24f/c74ef0ffd76316c75184.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:05:41.808Z","createdAt":"2026-11-02T19:05:41.808Z","sha256":"c74ef0ffd76316c75184b15542a40a8f0e5e5e0ca119751304bdb00192ea97d1","bytes":2470739,"mimeType":"image/png","thumbSha256":"cf4cca9a0b9ba01e0625b3545c6f9e52098a269e925027664fabb4617335a830","thumbBytes":281520,"thumbWidth":480,"thumbHeight":269},{"id":"photo-82679311","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-82679311","url":"media/albums/album-a087c24f/ee33609453170058455f.png","thumbUrl":"media/albums/album-a087c24f/ee33609453170058455f.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.674Z","createdAt":"2026-11-02T19:06:59.674Z","sha256":"ee33609453170058455fbe3bc9594d05ff637ef7548e4ea37b519d5fb2d11339","bytes":1776035,"mimeType":"image/png","thumbSha256":"0400c2ecb44cc0fe521c3e948d1c5244676ac0cfcd872b5164a0e0d17937792b","thumbBytes":217382,"thumbWidth":480,"thumbHeight":269},{"id":"photo-7ae4459d","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-7ae4459d","url":"media/albums/album-a087c24f/155e2166634e200a8965.png","thumbUrl":"media/albums/album-a087c24f/155e2166634e200a8965.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.816Z","createdAt":"2026-11-02T19:06:59.816Z","sha256":"155e2166634e200a8965ab73c2f0b790164091074ffec0a3692646c245af985d","bytes":2440451,"mimeType":"image/png","thumbSha256":"4bc7f4a45714fcccfa35940d6811cba9c0cdf8af03cb1514ebe6e6fea937b16c","thumbBytes":242894,"thumbWidth":480,"thumbHeight":269},{"id":"photo-09120d87","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-09120d87","url":"media/albums/album-a087c24f/72aa80900984e577330c.png","thumbUrl":"media/albums/album-a087c24f/72aa80900984e577330c.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.954Z","createdAt":"2026-11-02T19:06:59.954Z","sha256":"72aa80900984e577330ca8751f3f577b5aac1333421707e4639e69e7cbb50456","bytes":2465402,"mimeType":"image/png","thumbSha256":"4a3cdc80914ae8f6cc0d0945ed9d6c4bb3c6cbc19654556268106318f39cd30f","thumbBytes":249786,"thumbWidth":480,"thumbHeight":269},{"id":"photo-ea5fc3a4","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-ea5fc3a4","url":"media/albums/album-a087c24f/c9520a302e3d50d8fd91.png","thumbUrl":"media/albums/album-a087c24f/c9520a302e3d50d8fd91.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.101Z","createdAt":"2026-11-02T19:07:00.101Z","sha256":"c9520a302e3d50d8fd91c1dbae7d74d586590b38e2c49c28835606b24a79576e","bytes":2444319,"mimeType":"image/png","thumbSha256":"62f934c6929558ba1acfb36d38b6b893c73fa1f897313c592fa65fe081957827","thumbBytes":267123,"thumbWidth":480,"thumbHeight":269},{"id":"photo-badef086","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-badef086","url":"media/albums/album-a087c24f/ed31dec0d7abddcd7110.png","thumbUrl":"media/albums/album-a087c24f/ed31dec0d7abddcd7110.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.236Z","createdAt":"2026-11-02T19:07:00.236Z","sha256":"ed31dec0d7abddcd7110c58313f9bbd7599c109ac220770f4e7092acd45a8aea","bytes":2360772,"mimeType":"image/png","thumbSha256":"5498cc6138c216006bddd121ba3d8c82a31396e232d33315bb1cac091b4b8b38","thumbBytes":262649,"thumbWidth":480,"thumbHeight":269},{"id":"photo-49edffff","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-49edffff","url":"media/albums/album-a087c24f/e0ec8758c4e4feb124ca.png","thumbUrl":"media/albums/album-a087c24f/e0ec8758c4e4feb124ca.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.385Z","createdAt":"2026-11-02T19:07:00.385Z","sha256":"e0ec8758c4e4feb124ca7ff306e701e09fc2e642239f8c006eac7dad00e926f6","bytes":2384827,"mimeType":"image/png","thumbSha256":"67404b7aaf4b9ef0a7d35a3cd40fda9226b251cf9bd2f425df268c25383fed06","thumbBytes":272334,"thumbWidth":480,"thumbHeight":269},{"id":"photo-4c6ae3f2","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-4c6ae3f2","url":"media/albums/album-a087c24f/3aed977627eec8530b6e.png","thumbUrl":"media/albums/album-a087c24f/3aed977627eec8530b6e.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.520Z","createdAt":"2026-11-02T19:07:00.520Z","sha256":"3aed977627eec8530b6ee808aad8a2249e867df6d2e7db2863801339c3fcea43","bytes":1668712,"mimeType":"image/png","thumbSha256":"87876fa6c8019d5a4ec5fa1833a3997a45fd4972a201dd34b0d7351beb17916e","thumbBytes":216997,"thumbWidth":480,"thumbHeight":269},{"id":"photo-61db6bf4","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-61db6bf4","url":"media/albums/album-a087c24f/da916f6f547a8456d6df.png","thumbUrl":"media/albums/album-a087c24f/da916f6f547a8456d6df.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.652Z","createdAt":"2026-11-02T19:07:00.652Z","sha256":"da916f6f547a8456d6df33b074a1651c566f2c35a28ed2fc9ba27afe8bb3d5b0","bytes":2297257,"mimeType":"image/png","thumbSha256":"081563e9e7f5709cd3219ed0fdfa92dfec96fc1a642e21185733f733eabb97f5","thumbBytes":221135,"thumbWidth":480,"thumbHeight":269},{"id":"photo-d50c52a6","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d50c52a6","url":"media/albums/album-a087c24f/ebac8db7d38dbd0d2662.png","thumbUrl":"media/albums/album-a087c24f/ebac8db7d38dbd0d2662.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.785Z","createdAt":"2026-11-02T19:07:00.785Z","sha256":"ebac8db7d38dbd0d2662ae1418778a47bb209ad646a8376818db833f8f5b0de0","bytes":2480666,"mimeType":"image/png","thumbSha256":"5d6ffdcde410199ddc7050c3c15e0f4a06fcea67628d02214187af5a203ee3d5","thumbBytes":257904,"thumbWidth":480,"thumbHeight":269},{"id":"photo-d9efc201","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d9efc201","url":"media/albums/album-a087c24f/bccb88ad7bf91966af46.png","thumbUrl":"media/albums/album-a087c24f/bccb88ad7bf91966af46.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.919Z","createdAt":"2026-11-02T19:07:00.919Z","sha256":"bccb88ad7bf91966af469736346dc83151a72cef69601cf053dae20c9d39c724","bytes":2327376,"mimeType":"image/png","thumbSha256":"92fa14993aacaec9a2953ab341e970fe08a15d924ac5492d849b41cf928fcb9d","thumbBytes":242943,"thumbWidth":480,"thumbHeight":269},{"id":"photo-a2fe08dc","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a2fe08dc","url":"media/albums/album-a087c24f/0e5abb94de1cadbe2f76.png","thumbUrl":"media/albums/album-a087c24f/0e5abb94de1cadbe2f76.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.057Z","createdAt":"2026-11-02T19:07:01.057Z","sha256":"0e5abb94de1cadbe2f763147819a7ae9de643aa96587c1a27ce461ece7988609","bytes":1938926,"mimeType":"image/png","thumbSha256":"3b1c77c36540ef3aa3d64149e4812e95691760bcf1f0ea89ffc5c58c924eec16","thumbBytes":244013,"thumbWidth":480,"thumbHeight":269},{"id":"photo-2d578df9","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-2d578df9","url":"media/albums/album-a087c24f/5d22df5eacd3aadba155.png","thumbUrl":"media/albums/album-a087c24f/5d22df5eacd3aadba155.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.205Z","createdAt":"2026-11-02T19:07:01.205Z","sha256":"5d22df5eacd3aadba155deb10c00c0fb7ae56a0670cebc1c4782f0c1b13a89b6","bytes":2189138,"mimeType":"image/png","thumbSha256":"88c5461fcc009b86b0e537dd3d0123940cba3869cca5d7bf1d55aa90dbad1842","thumbBytes":251442,"thumbWidth":480,"thumbHeight":269},{"id":"photo-958d7c09","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-958d7c09","url":"media/albums/album-a087c24f/dfe407a2b371f4a741dc.png","thumbUrl":"media/albums/album-a087c24f/dfe407a2b371f4a741dc.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.350Z","createdAt":"2026-11-02T19:07:01.350Z","sha256":"dfe407a2b371f4a741dcda25a46b7f3791dd54cbf840363dfe0c6954cd7a41b3","bytes":2562617,"mimeType":"image/png","thumbSha256":"e0bc30c983fa7c02144078d73a0eebd6c2e8e8ace539bbdd56f70f131e80bc79","thumbBytes":263636,"thumbWidth":480,"thumbHeight":269},{"id":"photo-a8d544a0","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a8d544a0","url":"media/albums/album-a087c24f/c508896fd657212167aa.png","thumbUrl":"media/albums/album-a087c24f/c508896fd657212167aa.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.504Z","createdAt":"2026-11-02T19:07:01.504Z","sha256":"c508896fd657212167aabe6a33e2064ba28d4f4a4e17d427590b75cea726d9e5","bytes":2359569,"mimeType":"image/png","thumbSha256":"89c1276fca58aecf03f046c1e0a78df48055ef1b956a2b71aa05204cc59721c3","thumbBytes":272812,"thumbWidth":480,"thumbHeight":269},{"id":"photo-2a963b24","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-2a963b24","url":"media/albums/album-a087c24f/09373b32c573e5d67fd1.png","thumbUrl":"media/albums/album-a087c24f/09373b32c573e5d67fd1.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:07:01.635Z","createdAt":"2026-11-02T19:07:01.635Z","sha256":"09373b32c573e5d67fd195a679458ec429f4f09f8948dafadf8d7d50b5b047a8","bytes":2321263,"mimeType":"image/png","thumbSha256":"242d2532c8a0ee2b2932ea4f4b89d3aa5c6002556fa6669ed69d80041f494f58","thumbBytes":512557,"thumbWidth":480,"thumbHeight":480}],"createdAt":"2026-11-02T19:05:06.304Z","updatedAt":"2026-11-02T19:07:12.273Z","manifestUrl":"media/albums/album-a087c24f/manifest.json","slug":"midjourney-images-1","pageUrl":"albums/midjourney-images-1/","postToFeed":true,"display":"card"},{"id":"album-cd0cc08f","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-cd0cc08f","title":"Midjourney Misc Images","description":"Material Items","coverUrl":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.thumb.png","tags":["Midjourney","3D","Material Items","Metal","Texture"],"photos":[{"id":"photo-bba39fee","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-bba39fee","url":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.png","thumbUrl":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.156Z","createdAt":"2026-11-02T19:03:35.156Z","sha256":"13bab6379df92dcfcff7c16891d052e0c48b1ddd912e794dc1be3e5604d77063","bytes":1484244,"mimeType":"image/png","thumbSha256":"d306120c198a8a54bb4b00046e71b2c622523eb13ed175b75fa2afe710313830","thumbBytes":372520,"thumbWidth":480,"thumbHeight":480},{"id":"photo-31a931ce","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-31a931ce","url":"media/albums/album-cd0cc08f/529ef0987e2db777cf62.png","thumbUrl":"media/albums/album-cd0cc08f/529ef0987e2db777cf62.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.261Z","createdAt":"2026-11-02T19:03:35.261Z","sha256":"529ef0987e2db777cf621f280f6a7042fec9b26f88c24cf95001b0d05f7e6b3e","bytes":1640478,"mimeType":"image/png","thumbSha256":"5bf59a6679e0cb531df3e128c8385ea7d0b23668dcc0114d9c1d5dcec6be8fb3","thumbBytes":353966,"thumbWidth":480,"thumbHeight":480},{"id":"photo-92cc60db","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-92cc60db","url":"media/albums/album-cd0cc08f/e726a80974bb92174e08.png","thumbUrl":"media/albums/album-cd0cc08f/e726a80974bb92174e08.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.366Z","createdAt":"2026-11-02T19:03:35.366Z","sha256":"e726a80974bb92174e08c5e95cd97ea8a584ded8f22270e15800ed5a758c89ac","bytes":923526,"mimeType":"image/png","thumbSha256":"9040bfe4a95ab2fdcb685667fda23f84f49056b613cbc6d1db5cada06c12c360","thumbBytes":233642,"thumbWidth":480,"thumbHeight":480},{"id":"photo-d9a2c689","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d9a2c689","url":"media/albums/album-cd0cc08f/138bb2d0b13ea0c0cdea.png","thumbUrl":"media/albums/album-cd0cc08f/138bb2d0b13ea0c0cdea.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.477Z","createdAt":"2026-11-02T19:03:35.477Z","sha256":"138bb2d0b13ea0c0cdeaca42ecb9d0bc8ad7a9ea491e4ad10fab2f08fdf67187","bytes":1910896,"mimeType":"image/png","thumbSha256":"538565a443b0dc199b5ae61beeaf659a0866f75b1448fe0b50e54eb455be15d4","thumbBytes":384852,"thumbWidth":480,"thumbHeight":480}],"createdAt":"2026-11-02T19:02:36.709Z","updatedAt":"2026-11-02T19:04:11.258Z","manifestUrl":"media/albums/album-cd0cc08f/manifest.json","slug":"midjourney-misc-images","pageUrl":"albums/midjourney-misc-images/","postToFeed":true,"display":"card"},{"id":"album-271b2988","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-271b2988","title":"Midjourney Backgrounds","description":"Tiled Backgrounds","coverUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","tags":["Midjourney","Tiled","Images","Backgrounds"],"photos":[{"id":"photo-5a3b6668","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-5a3b6668","url":"media/albums/album-271b2988/8fc429d9f81cf14f494d.png","thumbUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:06.990Z","createdAt":"2026-11-02T19:01:06.990Z","sha256":"8fc429d9f81cf14f494d7d7572ff5ddd533a847061edcfe0c3df2126adad58d4","bytes":2608917,"mimeType":"image/png","thumbSha256":"422bbdacbd31278eb907bf4c54bdbfc62226e6f6e90177e8190835ed2ef3ff33","thumbBytes":576455,"thumbWidth":480,"thumbHeight":480},{"id":"photo-aa6f86ad","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-aa6f86ad","url":"media/albums/album-271b2988/ba30a30f7d2f5e473e33.png","thumbUrl":"media/albums/album-271b2988/ba30a30f7d2f5e473e33.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.131Z","createdAt":"2026-11-02T19:01:07.131Z","sha256":"ba30a30f7d2f5e473e3300896b7680290a34f458d97db2f40933034f00a3c22f","bytes":2153199,"mimeType":"image/png","thumbSha256":"027697dede8ee0c5f968af1568cf9d007618cf57adf85345b3390d91bd0c9f6f","thumbBytes":495431,"thumbWidth":480,"thumbHeight":480},{"id":"photo-cc0b2135","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-cc0b2135","url":"media/albums/album-271b2988/09fb1d9bfbf4c2f3fbc2.png","thumbUrl":"media/albums/album-271b2988/09fb1d9bfbf4c2f3fbc2.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.278Z","createdAt":"2026-11-02T19:01:07.278Z","sha256":"09fb1d9bfbf4c2f3fbc2d180f008518903ab4e8bc6a9042c4c127bde599085d6","bytes":2632906,"mimeType":"image/png","thumbSha256":"6b85d680ce7297f96c70a2ba6f5f44359fbf56fe85e4cd4e78be32b94db26880","thumbBytes":606996,"thumbWidth":480,"thumbHeight":480},{"id":"photo-36926187","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-36926187","url":"media/albums/album-271b2988/812b3a0a90c4cd68ae93.png","thumbUrl":"media/albums/album-271b2988/812b3a0a90c4cd68ae93.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.430Z","createdAt":"2026-11-02T19:01:07.430Z","sha256":"812b3a0a90c4cd68ae93ee43400f1e2a3c7645d69089cdd37c6b6469d27e60ff","bytes":2741869,"mimeType":"image/png","thumbSha256":"fdf3110b94e30d4f84a8719c96e023bd6c942a70ae6f7d02618af77a6a8aa71e","thumbBytes":615011,"thumbWidth":480,"thumbHeight":480},{"id":"photo-1e7a25db","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-1e7a25db","url":"media/albums/album-271b2988/f7b90e744355516f84e6.png","thumbUrl":"media/albums/album-271b2988/f7b90e744355516f84e6.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.571Z","createdAt":"2026-11-02T19:01:07.571Z","sha256":"f7b90e744355516f84e65d0215258783a2552e53c124a1fbde37a650c9c530b8","bytes":2620930,"mimeType":"image/png","thumbSha256":"2ee2f955fbdc1973f39a84bbcf566b7d0051e6b9e7298d27c26d91f084735d70","thumbBytes":588091,"thumbWidth":480,"thumbHeight":480},{"id":"photo-b0a2d188","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-b0a2d188","url":"media/albums/album-271b2988/b888eb11d0c103f03f79.png","thumbUrl":"media/albums/album-271b2988/b888eb11d0c103f03f79.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.699Z","createdAt":"2026-11-02T19:01:07.699Z","sha256":"b888eb11d0c103f03f79cbb0681ce88096f2c87f7e50beca892223e5602a9b63","bytes":2070817,"mimeType":"image/png","thumbSha256":"e3a1ec3217dc6f814d760bf637ae9a5441e254a2b0f6807692738cdd385c9c30","thumbBytes":436019,"thumbWidth":480,"thumbHeight":480},{"id":"photo-0bdbb980","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-0bdbb980","url":"media/albums/album-271b2988/0db5b1883d0936a31d6c.png","thumbUrl":"media/albums/album-271b2988/0db5b1883d0936a31d6c.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.847Z","createdAt":"2026-11-02T19:01:07.847Z","sha256":"0db5b1883d0936a31d6c20f3c3ea65d209957f417505bdf71e2e6a1b5c75e809","bytes":2790571,"mimeType":"image/png","thumbSha256":"dd5e7a0bbb33880217973552e6b06e3290c9be748942bf0c7a0217e6d21b74af","thumbBytes":642671,"thumbWidth":480,"thumbHeight":480},{"id":"photo-a4cf102c","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a4cf102c","url":"media/albums/album-271b2988/32cb2b1dfa3aaa094120.png","thumbUrl":"media/albums/album-271b2988/32cb2b1dfa3aaa094120.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.991Z","createdAt":"2026-11-02T19:01:07.991Z","sha256":"32cb2b1dfa3aaa094120ddbf7e67f4e824155cef40b2a092d6c00dff11606240","bytes":2555658,"mimeType":"image/png","thumbSha256":"d7243dd7d8287714f18540eaaaceab41822ed8d5c2e557b404a126840a0528b1","thumbBytes":585392,"thumbWidth":480,"thumbHeight":480},{"id":"photo-6c1e40ff","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-6c1e40ff","url":"media/albums/album-271b2988/b4a7251f4485d37a372e.png","thumbUrl":"media/albums/album-271b2988/b4a7251f4485d37a372e.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:08.125Z","createdAt":"2026-11-02T19:01:08.125Z","sha256":"b4a7251f4485d37a372e6b61bcba8b2ebe0741cf4c63b55c99fa402a14a6efc9","bytes":1840895,"mimeType":"image/png","thumbSha256":"0ad364a238342b92edccc1bc583544bf991c3f34529e410745d42ddd4c97ebdb","thumbBytes":459487,"thumbWidth":480,"thumbHeight":480},{"id":"photo-4af52108","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-4af52108","url":"media/albums/album-271b2988/8fc429d9f81cf14f494d.png","thumbUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:08.254Z","createdAt":"2026-11-02T19:01:08.254Z","sha256":"8fc429d9f81cf14f494d7d7572ff5ddd533a847061edcfe0c3df2126adad58d4","bytes":2608917,"mimeType":"image/png","thumbSha256":"422bbdacbd31278eb907bf4c54bdbfc62226e6f6e90177e8190835ed2ef3ff33","thumbBytes":576455,"thumbWidth":480,"thumbHeight":480},{"id":"photo-cbc60756","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-cbc60756","url":"media/albums/album-271b2988/91ef925b5f4e6d7b0590.png","thumbUrl":"media/albums/album-271b2988/91ef925b5f4e6d7b0590.thumb.png","caption":"","altText":"","tags":[],"width":1344,"height":896,"takenAt":"2026-11-02T19:01:08.385Z","createdAt":"2026-11-02T19:01:08.385Z","sha256":"91ef925b5f4e6d7b05905ad75581764bf869208f5e86ef9c3254b2f2ad6e7485","bytes":2644848,"mimeType":"image/png","thumbSha256":"a7124cac90dbbaa737e04affabe46bce335bc4910e875362f88936e9ec180baa","thumbBytes":307660,"thumbWidth":480,"thumbHeight":320}],"createdAt":"2026-11-02T18:59:36.274Z","updatedAt":"2026-11-02T19:02:04.713Z","manifestUrl":"media/albums/album-271b2988/manifest.json","slug":"midjourney-backgrounds","pageUrl":"albums/midjourney-backgrounds/","postToFeed":true,"display":"card"}],"proof":{"type":"Ed25519Signature2020","created":"2026-11-04T17:21:17.454Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"1na2q9FqILAiNf7NqVZDGMwIpujGWQ2v7gYH70WzvmkCK0EyxbPHp7mrqQuHec7rUXnadBl68Cp4Ssc9W_s1DA"}},"items":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-11-24T16:29:41.758Z","items":[{"id":"item-27f44161","canonicalUrl":"https://linesc.github.io/cwl-webring/api/items.json#item-item-27f44161","type":"like","title":"Midjourney Images #1","targetUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-0912fbbb","targetAuthorUrl":"https://linesc.github.io/cwl-webring","targetAuthorName":"Corey Lines","category":"photo","commentary":"","mediaUrl":"","rating":5,"tags":[],"createdAt":"2026-11-24T16:29:18.620Z"}],"proof":{"type":"Ed25519Signature2020","created":"2026-11-24T16:29:41.758Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"pFoIYl0W-VL_7X1q7OKNruVUnhwwvXC1PkV6T6YqfNb8a7u_EdYaC5WseoLrUnKj_FKE-PoCBTxL3j6S-ubMDw"}},"connections":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-11-24T15:04:25.171Z","friends":[{"id":"friend-56c16b3c","siteUrl":"https://lines2code.com/social","did":"did:web:lines2code.com:social","displayName":"Corey Lines","handle":"my-profile.local","avatarUrl":"media/profile/avatar-5dd65baf2b5555728538.png","bio":"Welcome to my self-contained corner of the web! Everything here is hosted as static JSON \u0026 HTML, managed locally, published \u0026 synced from my Webring Studio application, and federated across my group of friends.","relationship":[],"visibility":"public","addedAt":"2026-10-22T13:37:44.811Z"}],"webrings":[{"id":"hosted-fd0be054","name":"Technology Professionals","hubUrl":"https://linesc.github.io/cwl-webring/api/rings/technology-professionals.json","description":"A ring of technology professionals in the wild","joinedAt":"2026-11-04T19:07:06.700Z","memberCount":1,"directoryUrl":"https://linesc.github.io/cwl-webring/rings/technology-professionals/"}],"endorsements":[],"proof":{"type":"Ed25519Signature2020","created":"2026-11-24T15:04:25.171Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"NWd1UuAfuYPaeOg2H8CGfuAnzzM7kLvbtC81BYch3_xlvXK3AElkHFCwUnXMJDmaZNcMsgppeFk5P8qw3dK9DA"}}};</script>
-  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.collapse{visibility:collapse}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.mx-auto{margin-left:auto;margin-right:auto}.-mt-16{margin-top:-4rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-10{height:2.5rem}.h-12{height:3rem}.h-28{height:7rem}.h-40{height:10rem}.h-48{height:12rem}.h-full{height:100%}.max-h-80{max-height:20rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-28{width:7rem}.w-64{width:16rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink,.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.snap-x{scroll-snap-type:x var(--tw-scroll-snap-strictness)}.snap-start{scroll-snap-align:start}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-4{border-width:4px}.border-t{border-top-width:1px}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-indigo-500\/30{border-color:rgba(99,102,241,.3)}.border-pink-500\/20{border-color:rgba(236,72,153,.2)}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/30{background-color:rgba(0,0,0,.3)}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-indigo-500\/20{background-color:rgba(99,102,241,.2)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-pink-500\/10{background-color:rgba(236,72,153,.1)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-purple-500\/20{background-color:rgba(168,85,247,.2)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:.75rem}.pb-6{padding-bottom:1.5rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.pt-6{padding-top:1.5rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-pink-300{--tw-text-opacity:1;color:rgb(249 168 212/var(--tw-text-opacity,1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-50{opacity:.5}.opacity-60{opacity:.6}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.opacity-80{opacity:.8}.opacity-85{opacity:.85}.opacity-90{opacity:.9}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.\!ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color)!important;--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)!important;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)!important}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:#0f172a}::-webkit-scrollbar-thumb{background:#334155;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#475569}.studio-prose h2{font-size:1.25rem;font-weight:700;margin:.8rem 0 .4rem}.studio-prose h3{font-size:1.1rem;font-weight:700;margin:.7rem 0 .35rem}.studio-prose h4,.studio-prose h5{font-weight:700;margin:.6rem 0 .3rem}.studio-prose p{margin:.4rem 0;line-height:1.6}.studio-prose ul{list-style:disc;padding-left:1.4rem}.studio-prose ol{list-style:decimal;padding-left:1.4rem}.studio-prose a{color:#a5b4fc;text-decoration:underline}.studio-prose blockquote{border-left:3px solid #6366f1;padding-left:.8rem;opacity:.9}.studio-prose code{background:rgba(0,0,0,.35);padding:.1rem .3rem;border-radius:.25rem}.studio-prose pre{background:rgba(0,0,0,.35);padding:.6rem .8rem;border-radius:.5rem;overflow-x:auto}.studio-prose table{border-collapse:collapse;margin:.5rem 0}.studio-prose td,.studio-prose th{border:1px solid #334155;padding:.3rem .6rem;text-align:left}.studio-prose hr{border:0;border-top:1px solid #334155;margin:.8rem 0}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-indigo-400\/50:hover{border-color:rgba(129,140,248,.5)}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.hover\:bg-indigo-500\/30:hover{background-color:rgba(99,102,241,.3)}.hover\:bg-pink-500\/30:hover{background-color:rgba(236,72,153,.3)}.hover\:bg-purple-500\/30:hover{background-color:rgba(168,85,247,.3)}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:opacity-80:hover{opacity:.8}.hover\:opacity-90:hover{opacity:.9}@media (min-width:640px){.sm\:inline{display:inline}.sm\:h-60{height:15rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}</style>
+  <script>window.__WEBRING_BUNDLE__ = {"didDocument":{"@context":["https://www.w3.org/ns/did/v1","https://w3id.org/security/suites/ed25519-2020/v1"],"id":"did:web:linesc.github.io:cwl-webring","alsoKnownAs":["at://my-profile.local","https://linesc.github.io/cwl-webring"],"verificationMethod":[{"id":"did:web:linesc.github.io:cwl-webring#key-1","type":"Ed25519VerificationKey2020","controller":"did:web:linesc.github.io:cwl-webring","publicKeyPem":"-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAKfWp5g3dZbympiDeu7BZE8amqlTIH4MoWDNFcYQTZjg=\n-----END PUBLIC KEY-----\n"}],"service":[{"id":"#webring","type":"WebringProfileService","serviceEndpoint":"https://linesc.github.io/cwl-webring/api/manifest.json"},{"id":"#atproto_pds","type":"AtprotoPersonalDataServer","serviceEndpoint":"https://bsky.social"}]},"manifest":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-12-09T01:28:54.867Z","endpoints":{"did":"/.well-known/did.json","profile":"/api/profile.json","albums":"/api/albums.json","items":"/api/items.json","connections":"/api/connections.json"},"stats":{"albumCount":3,"photoCount":31,"itemCount":0,"friendCount":1,"webringCount":1},"documents":{"did":{"sha256":"e2171f054087728b5892c5475cd5fd9ba917d808911d0ecaef55fc5443ce43ca"},"profile":{"sha256":"8ec5fae6e95c06592b533b8d79858ff98d193de02fb6b254e2ebcea20f333862"},"albums":{"sha256":"d690a90df8eeecc8cf9f96c8552371af572d5b1bed4c2b22967a5ba6543b31ca"},"items":{"sha256":"762783c1c51540790dc410f8f1635e65b748ef28150a728336998c400fbd6519"},"connections":{"sha256":"cd4a1d94e31c374d1b0a096004febff59352ab6d6ff09d954c2abf456a64b1e3"}},"proof":{"type":"Ed25519Signature2020","created":"2026-12-09T01:28:54.867Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"9QoZryHYurZI-c5RkjRuKAmmUHTef44VBbY8wDY-ffK7VKA-QEvB39GSOp3Xe9qheb1WKCykb3mQ7Sit19HQCg"}},"profile":{"schemaVersion":"1.0.0","did":"did:web:linesc.github.io:cwl-webring","siteUrl":"https://linesc.github.io/cwl-webring","handle":"my-profile.local","displayName":"Corey Lines","tagline":"Senior Quality Engineer, Web Application Developer, Sheppard of Agents","bio":"As a Senior Quality Engineer at REDspace, I have spent over 15 years embedded within the Viacom, CBS, and Paramount+ ecosystem, helping build and validate the systems that power modern streaming.\n\nMy current focus is backend quality engineering, where I support functional and automated testing for enterprise video orchestration and packaging services. Leveraging custom Java/TestNG frameworks, I validate complex API behaviors to ensure the reliability of massive, high-visibility content delivery pipelines.\n\nOver my tenure, my role has continuously evolved alongside the media landscape, backed by technical experience in web development and complex analytics integration for major brands like Comedy Central and Nickelodeon. I thrive on adaptability, deep technical problem-solving, and ensuring the seamless delivery of world-class digital experiences.","location":"","avatarUrl":"media/profile/avatar-2d1e87c7e5df5d3dc0cb.png","bannerUrl":"https://linesc.github.io/cwl-webring/cover-image.jpeg","interests":["Technology","Web Development","Science","Sociology","Philosophy","Design","Surfing","Mountain Biking","Hiking"],"customLinks":[{"label":"My Webring Feed","url":"./cwl-webring/api/manifest.json"},{"label":"DID Identity","url":"./cwl-webring/.well-known/did.json"}],"theme":"neo-webring","appearance":{"accent":"#6366f1","font":"sans","corners":"rounded","bannerHeight":"tall"},"layout":[{"id":"text-hav51w","title":"About me","visible":true,"type":"text","options":{"markdown":"Corey is a Halifax‑based technologist with four decades of hands‑on computing experience, and has been tinkering with computers since the days when programs loaded from cassette tapes and every pixel felt like magic. \n\nThat early curiosity carried him through the C64, MS‑DOS, Windows, the rise of the web, and into a career spent building and improving digital experiences. His path blends technical depth with a socio-technical perspective, shaped by studies in **Sociology \u0026 Anthropology**, and science, technology \u0026 society at Mount Allison University.\n\nAfter completing an honors diploma in **Applied Information Technology**, Corey moved into teaching and then into front‑end development, contributing to early e‑learning platforms at Click2Learn and later at LogicBay, to work on a wide range of digital products. Since 2008, he has been part of REDspace, working across front‑end development, analytics, and quality engineering."}},{"id":"default-items","visible":true,"type":"items","options":{"kinds":["post","like","share","recommendation","comment"]}},{"id":"default-albums","visible":true,"type":"albums","options":{"style":"grid"}},{"id":"default-friends","visible":true,"type":"friends","options":{}},{"id":"default-guestbook","visible":true,"type":"guestbook","options":{}}],"atprotoHandle":"","updatedAt":"2026-12-09T01:28:54.867Z","proof":{"type":"Ed25519Signature2020","created":"2026-12-09T01:28:54.867Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"ucuByHkzQElWoMF6onQ7i_xfTIENSeFiojodJWSWD__xsf1hpvT0e__Ea32VaMJSs9aRWy6-onZdbm3nnFkbBQ"}},"albums":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-11-04T17:21:17.454Z","albums":[{"id":"album-a087c24f","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-a087c24f","title":"Midjourney Images #1","description":"","coverUrl":"media/albums/album-a087c24f/c74ef0ffd76316c75184.thumb.png","tags":[],"photos":[{"id":"photo-0912fbbb","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-0912fbbb","url":"media/albums/album-a087c24f/c74ef0ffd76316c75184.png","thumbUrl":"media/albums/album-a087c24f/c74ef0ffd76316c75184.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:05:41.808Z","createdAt":"2026-11-02T19:05:41.808Z","sha256":"c74ef0ffd76316c75184b15542a40a8f0e5e5e0ca119751304bdb00192ea97d1","bytes":2470739,"mimeType":"image/png","thumbSha256":"cf4cca9a0b9ba01e0625b3545c6f9e52098a269e925027664fabb4617335a830","thumbBytes":281520,"thumbWidth":480,"thumbHeight":269},{"id":"photo-82679311","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-82679311","url":"media/albums/album-a087c24f/ee33609453170058455f.png","thumbUrl":"media/albums/album-a087c24f/ee33609453170058455f.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.674Z","createdAt":"2026-11-02T19:06:59.674Z","sha256":"ee33609453170058455fbe3bc9594d05ff637ef7548e4ea37b519d5fb2d11339","bytes":1776035,"mimeType":"image/png","thumbSha256":"0400c2ecb44cc0fe521c3e948d1c5244676ac0cfcd872b5164a0e0d17937792b","thumbBytes":217382,"thumbWidth":480,"thumbHeight":269},{"id":"photo-7ae4459d","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-7ae4459d","url":"media/albums/album-a087c24f/155e2166634e200a8965.png","thumbUrl":"media/albums/album-a087c24f/155e2166634e200a8965.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.816Z","createdAt":"2026-11-02T19:06:59.816Z","sha256":"155e2166634e200a8965ab73c2f0b790164091074ffec0a3692646c245af985d","bytes":2440451,"mimeType":"image/png","thumbSha256":"4bc7f4a45714fcccfa35940d6811cba9c0cdf8af03cb1514ebe6e6fea937b16c","thumbBytes":242894,"thumbWidth":480,"thumbHeight":269},{"id":"photo-09120d87","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-09120d87","url":"media/albums/album-a087c24f/72aa80900984e577330c.png","thumbUrl":"media/albums/album-a087c24f/72aa80900984e577330c.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:06:59.954Z","createdAt":"2026-11-02T19:06:59.954Z","sha256":"72aa80900984e577330ca8751f3f577b5aac1333421707e4639e69e7cbb50456","bytes":2465402,"mimeType":"image/png","thumbSha256":"4a3cdc80914ae8f6cc0d0945ed9d6c4bb3c6cbc19654556268106318f39cd30f","thumbBytes":249786,"thumbWidth":480,"thumbHeight":269},{"id":"photo-ea5fc3a4","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-ea5fc3a4","url":"media/albums/album-a087c24f/c9520a302e3d50d8fd91.png","thumbUrl":"media/albums/album-a087c24f/c9520a302e3d50d8fd91.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.101Z","createdAt":"2026-11-02T19:07:00.101Z","sha256":"c9520a302e3d50d8fd91c1dbae7d74d586590b38e2c49c28835606b24a79576e","bytes":2444319,"mimeType":"image/png","thumbSha256":"62f934c6929558ba1acfb36d38b6b893c73fa1f897313c592fa65fe081957827","thumbBytes":267123,"thumbWidth":480,"thumbHeight":269},{"id":"photo-badef086","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-badef086","url":"media/albums/album-a087c24f/ed31dec0d7abddcd7110.png","thumbUrl":"media/albums/album-a087c24f/ed31dec0d7abddcd7110.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.236Z","createdAt":"2026-11-02T19:07:00.236Z","sha256":"ed31dec0d7abddcd7110c58313f9bbd7599c109ac220770f4e7092acd45a8aea","bytes":2360772,"mimeType":"image/png","thumbSha256":"5498cc6138c216006bddd121ba3d8c82a31396e232d33315bb1cac091b4b8b38","thumbBytes":262649,"thumbWidth":480,"thumbHeight":269},{"id":"photo-49edffff","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-49edffff","url":"media/albums/album-a087c24f/e0ec8758c4e4feb124ca.png","thumbUrl":"media/albums/album-a087c24f/e0ec8758c4e4feb124ca.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.385Z","createdAt":"2026-11-02T19:07:00.385Z","sha256":"e0ec8758c4e4feb124ca7ff306e701e09fc2e642239f8c006eac7dad00e926f6","bytes":2384827,"mimeType":"image/png","thumbSha256":"67404b7aaf4b9ef0a7d35a3cd40fda9226b251cf9bd2f425df268c25383fed06","thumbBytes":272334,"thumbWidth":480,"thumbHeight":269},{"id":"photo-4c6ae3f2","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-4c6ae3f2","url":"media/albums/album-a087c24f/3aed977627eec8530b6e.png","thumbUrl":"media/albums/album-a087c24f/3aed977627eec8530b6e.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.520Z","createdAt":"2026-11-02T19:07:00.520Z","sha256":"3aed977627eec8530b6ee808aad8a2249e867df6d2e7db2863801339c3fcea43","bytes":1668712,"mimeType":"image/png","thumbSha256":"87876fa6c8019d5a4ec5fa1833a3997a45fd4972a201dd34b0d7351beb17916e","thumbBytes":216997,"thumbWidth":480,"thumbHeight":269},{"id":"photo-61db6bf4","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-61db6bf4","url":"media/albums/album-a087c24f/da916f6f547a8456d6df.png","thumbUrl":"media/albums/album-a087c24f/da916f6f547a8456d6df.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.652Z","createdAt":"2026-11-02T19:07:00.652Z","sha256":"da916f6f547a8456d6df33b074a1651c566f2c35a28ed2fc9ba27afe8bb3d5b0","bytes":2297257,"mimeType":"image/png","thumbSha256":"081563e9e7f5709cd3219ed0fdfa92dfec96fc1a642e21185733f733eabb97f5","thumbBytes":221135,"thumbWidth":480,"thumbHeight":269},{"id":"photo-d50c52a6","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d50c52a6","url":"media/albums/album-a087c24f/ebac8db7d38dbd0d2662.png","thumbUrl":"media/albums/album-a087c24f/ebac8db7d38dbd0d2662.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.785Z","createdAt":"2026-11-02T19:07:00.785Z","sha256":"ebac8db7d38dbd0d2662ae1418778a47bb209ad646a8376818db833f8f5b0de0","bytes":2480666,"mimeType":"image/png","thumbSha256":"5d6ffdcde410199ddc7050c3c15e0f4a06fcea67628d02214187af5a203ee3d5","thumbBytes":257904,"thumbWidth":480,"thumbHeight":269},{"id":"photo-d9efc201","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d9efc201","url":"media/albums/album-a087c24f/bccb88ad7bf91966af46.png","thumbUrl":"media/albums/album-a087c24f/bccb88ad7bf91966af46.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:00.919Z","createdAt":"2026-11-02T19:07:00.919Z","sha256":"bccb88ad7bf91966af469736346dc83151a72cef69601cf053dae20c9d39c724","bytes":2327376,"mimeType":"image/png","thumbSha256":"92fa14993aacaec9a2953ab341e970fe08a15d924ac5492d849b41cf928fcb9d","thumbBytes":242943,"thumbWidth":480,"thumbHeight":269},{"id":"photo-a2fe08dc","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a2fe08dc","url":"media/albums/album-a087c24f/0e5abb94de1cadbe2f76.png","thumbUrl":"media/albums/album-a087c24f/0e5abb94de1cadbe2f76.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.057Z","createdAt":"2026-11-02T19:07:01.057Z","sha256":"0e5abb94de1cadbe2f763147819a7ae9de643aa96587c1a27ce461ece7988609","bytes":1938926,"mimeType":"image/png","thumbSha256":"3b1c77c36540ef3aa3d64149e4812e95691760bcf1f0ea89ffc5c58c924eec16","thumbBytes":244013,"thumbWidth":480,"thumbHeight":269},{"id":"photo-2d578df9","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-2d578df9","url":"media/albums/album-a087c24f/5d22df5eacd3aadba155.png","thumbUrl":"media/albums/album-a087c24f/5d22df5eacd3aadba155.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.205Z","createdAt":"2026-11-02T19:07:01.205Z","sha256":"5d22df5eacd3aadba155deb10c00c0fb7ae56a0670cebc1c4782f0c1b13a89b6","bytes":2189138,"mimeType":"image/png","thumbSha256":"88c5461fcc009b86b0e537dd3d0123940cba3869cca5d7bf1d55aa90dbad1842","thumbBytes":251442,"thumbWidth":480,"thumbHeight":269},{"id":"photo-958d7c09","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-958d7c09","url":"media/albums/album-a087c24f/dfe407a2b371f4a741dc.png","thumbUrl":"media/albums/album-a087c24f/dfe407a2b371f4a741dc.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.350Z","createdAt":"2026-11-02T19:07:01.350Z","sha256":"dfe407a2b371f4a741dcda25a46b7f3791dd54cbf840363dfe0c6954cd7a41b3","bytes":2562617,"mimeType":"image/png","thumbSha256":"e0bc30c983fa7c02144078d73a0eebd6c2e8e8ace539bbdd56f70f131e80bc79","thumbBytes":263636,"thumbWidth":480,"thumbHeight":269},{"id":"photo-a8d544a0","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a8d544a0","url":"media/albums/album-a087c24f/c508896fd657212167aa.png","thumbUrl":"media/albums/album-a087c24f/c508896fd657212167aa.thumb.png","caption":"","altText":"","tags":[],"width":1456,"height":816,"takenAt":"2026-11-02T19:07:01.504Z","createdAt":"2026-11-02T19:07:01.504Z","sha256":"c508896fd657212167aabe6a33e2064ba28d4f4a4e17d427590b75cea726d9e5","bytes":2359569,"mimeType":"image/png","thumbSha256":"89c1276fca58aecf03f046c1e0a78df48055ef1b956a2b71aa05204cc59721c3","thumbBytes":272812,"thumbWidth":480,"thumbHeight":269},{"id":"photo-2a963b24","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-2a963b24","url":"media/albums/album-a087c24f/09373b32c573e5d67fd1.png","thumbUrl":"media/albums/album-a087c24f/09373b32c573e5d67fd1.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:07:01.635Z","createdAt":"2026-11-02T19:07:01.635Z","sha256":"09373b32c573e5d67fd195a679458ec429f4f09f8948dafadf8d7d50b5b047a8","bytes":2321263,"mimeType":"image/png","thumbSha256":"242d2532c8a0ee2b2932ea4f4b89d3aa5c6002556fa6669ed69d80041f494f58","thumbBytes":512557,"thumbWidth":480,"thumbHeight":480}],"createdAt":"2026-11-02T19:05:06.304Z","updatedAt":"2026-11-02T19:07:12.273Z","manifestUrl":"media/albums/album-a087c24f/manifest.json","slug":"midjourney-images-1","pageUrl":"albums/midjourney-images-1/","postToFeed":true,"display":"card"},{"id":"album-cd0cc08f","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-cd0cc08f","title":"Midjourney Misc Images","description":"Material Items","coverUrl":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.thumb.png","tags":["Midjourney","3D","Material Items","Metal","Texture"],"photos":[{"id":"photo-bba39fee","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-bba39fee","url":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.png","thumbUrl":"media/albums/album-cd0cc08f/13bab6379df92dcfcff7.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.156Z","createdAt":"2026-11-02T19:03:35.156Z","sha256":"13bab6379df92dcfcff7c16891d052e0c48b1ddd912e794dc1be3e5604d77063","bytes":1484244,"mimeType":"image/png","thumbSha256":"d306120c198a8a54bb4b00046e71b2c622523eb13ed175b75fa2afe710313830","thumbBytes":372520,"thumbWidth":480,"thumbHeight":480},{"id":"photo-31a931ce","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-31a931ce","url":"media/albums/album-cd0cc08f/529ef0987e2db777cf62.png","thumbUrl":"media/albums/album-cd0cc08f/529ef0987e2db777cf62.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.261Z","createdAt":"2026-11-02T19:03:35.261Z","sha256":"529ef0987e2db777cf621f280f6a7042fec9b26f88c24cf95001b0d05f7e6b3e","bytes":1640478,"mimeType":"image/png","thumbSha256":"5bf59a6679e0cb531df3e128c8385ea7d0b23668dcc0114d9c1d5dcec6be8fb3","thumbBytes":353966,"thumbWidth":480,"thumbHeight":480},{"id":"photo-92cc60db","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-92cc60db","url":"media/albums/album-cd0cc08f/e726a80974bb92174e08.png","thumbUrl":"media/albums/album-cd0cc08f/e726a80974bb92174e08.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.366Z","createdAt":"2026-11-02T19:03:35.366Z","sha256":"e726a80974bb92174e08c5e95cd97ea8a584ded8f22270e15800ed5a758c89ac","bytes":923526,"mimeType":"image/png","thumbSha256":"9040bfe4a95ab2fdcb685667fda23f84f49056b613cbc6d1db5cada06c12c360","thumbBytes":233642,"thumbWidth":480,"thumbHeight":480},{"id":"photo-d9a2c689","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-d9a2c689","url":"media/albums/album-cd0cc08f/138bb2d0b13ea0c0cdea.png","thumbUrl":"media/albums/album-cd0cc08f/138bb2d0b13ea0c0cdea.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:03:35.477Z","createdAt":"2026-11-02T19:03:35.477Z","sha256":"138bb2d0b13ea0c0cdeaca42ecb9d0bc8ad7a9ea491e4ad10fab2f08fdf67187","bytes":1910896,"mimeType":"image/png","thumbSha256":"538565a443b0dc199b5ae61beeaf659a0866f75b1448fe0b50e54eb455be15d4","thumbBytes":384852,"thumbWidth":480,"thumbHeight":480}],"createdAt":"2026-11-02T19:02:36.709Z","updatedAt":"2026-11-02T19:04:11.258Z","manifestUrl":"media/albums/album-cd0cc08f/manifest.json","slug":"midjourney-misc-images","pageUrl":"albums/midjourney-misc-images/","postToFeed":true,"display":"card"},{"id":"album-271b2988","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#album-album-271b2988","title":"Midjourney Backgrounds","description":"Tiled Backgrounds","coverUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","tags":["Midjourney","Tiled","Images","Backgrounds"],"photos":[{"id":"photo-5a3b6668","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-5a3b6668","url":"media/albums/album-271b2988/8fc429d9f81cf14f494d.png","thumbUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:06.990Z","createdAt":"2026-11-02T19:01:06.990Z","sha256":"8fc429d9f81cf14f494d7d7572ff5ddd533a847061edcfe0c3df2126adad58d4","bytes":2608917,"mimeType":"image/png","thumbSha256":"422bbdacbd31278eb907bf4c54bdbfc62226e6f6e90177e8190835ed2ef3ff33","thumbBytes":576455,"thumbWidth":480,"thumbHeight":480},{"id":"photo-aa6f86ad","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-aa6f86ad","url":"media/albums/album-271b2988/ba30a30f7d2f5e473e33.png","thumbUrl":"media/albums/album-271b2988/ba30a30f7d2f5e473e33.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.131Z","createdAt":"2026-11-02T19:01:07.131Z","sha256":"ba30a30f7d2f5e473e3300896b7680290a34f458d97db2f40933034f00a3c22f","bytes":2153199,"mimeType":"image/png","thumbSha256":"027697dede8ee0c5f968af1568cf9d007618cf57adf85345b3390d91bd0c9f6f","thumbBytes":495431,"thumbWidth":480,"thumbHeight":480},{"id":"photo-cc0b2135","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-cc0b2135","url":"media/albums/album-271b2988/09fb1d9bfbf4c2f3fbc2.png","thumbUrl":"media/albums/album-271b2988/09fb1d9bfbf4c2f3fbc2.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.278Z","createdAt":"2026-11-02T19:01:07.278Z","sha256":"09fb1d9bfbf4c2f3fbc2d180f008518903ab4e8bc6a9042c4c127bde599085d6","bytes":2632906,"mimeType":"image/png","thumbSha256":"6b85d680ce7297f96c70a2ba6f5f44359fbf56fe85e4cd4e78be32b94db26880","thumbBytes":606996,"thumbWidth":480,"thumbHeight":480},{"id":"photo-36926187","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-36926187","url":"media/albums/album-271b2988/812b3a0a90c4cd68ae93.png","thumbUrl":"media/albums/album-271b2988/812b3a0a90c4cd68ae93.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.430Z","createdAt":"2026-11-02T19:01:07.430Z","sha256":"812b3a0a90c4cd68ae93ee43400f1e2a3c7645d69089cdd37c6b6469d27e60ff","bytes":2741869,"mimeType":"image/png","thumbSha256":"fdf3110b94e30d4f84a8719c96e023bd6c942a70ae6f7d02618af77a6a8aa71e","thumbBytes":615011,"thumbWidth":480,"thumbHeight":480},{"id":"photo-1e7a25db","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-1e7a25db","url":"media/albums/album-271b2988/f7b90e744355516f84e6.png","thumbUrl":"media/albums/album-271b2988/f7b90e744355516f84e6.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.571Z","createdAt":"2026-11-02T19:01:07.571Z","sha256":"f7b90e744355516f84e65d0215258783a2552e53c124a1fbde37a650c9c530b8","bytes":2620930,"mimeType":"image/png","thumbSha256":"2ee2f955fbdc1973f39a84bbcf566b7d0051e6b9e7298d27c26d91f084735d70","thumbBytes":588091,"thumbWidth":480,"thumbHeight":480},{"id":"photo-b0a2d188","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-b0a2d188","url":"media/albums/album-271b2988/b888eb11d0c103f03f79.png","thumbUrl":"media/albums/album-271b2988/b888eb11d0c103f03f79.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.699Z","createdAt":"2026-11-02T19:01:07.699Z","sha256":"b888eb11d0c103f03f79cbb0681ce88096f2c87f7e50beca892223e5602a9b63","bytes":2070817,"mimeType":"image/png","thumbSha256":"e3a1ec3217dc6f814d760bf637ae9a5441e254a2b0f6807692738cdd385c9c30","thumbBytes":436019,"thumbWidth":480,"thumbHeight":480},{"id":"photo-0bdbb980","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-0bdbb980","url":"media/albums/album-271b2988/0db5b1883d0936a31d6c.png","thumbUrl":"media/albums/album-271b2988/0db5b1883d0936a31d6c.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.847Z","createdAt":"2026-11-02T19:01:07.847Z","sha256":"0db5b1883d0936a31d6c20f3c3ea65d209957f417505bdf71e2e6a1b5c75e809","bytes":2790571,"mimeType":"image/png","thumbSha256":"dd5e7a0bbb33880217973552e6b06e3290c9be748942bf0c7a0217e6d21b74af","thumbBytes":642671,"thumbWidth":480,"thumbHeight":480},{"id":"photo-a4cf102c","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-a4cf102c","url":"media/albums/album-271b2988/32cb2b1dfa3aaa094120.png","thumbUrl":"media/albums/album-271b2988/32cb2b1dfa3aaa094120.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:07.991Z","createdAt":"2026-11-02T19:01:07.991Z","sha256":"32cb2b1dfa3aaa094120ddbf7e67f4e824155cef40b2a092d6c00dff11606240","bytes":2555658,"mimeType":"image/png","thumbSha256":"d7243dd7d8287714f18540eaaaceab41822ed8d5c2e557b404a126840a0528b1","thumbBytes":585392,"thumbWidth":480,"thumbHeight":480},{"id":"photo-6c1e40ff","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-6c1e40ff","url":"media/albums/album-271b2988/b4a7251f4485d37a372e.png","thumbUrl":"media/albums/album-271b2988/b4a7251f4485d37a372e.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:08.125Z","createdAt":"2026-11-02T19:01:08.125Z","sha256":"b4a7251f4485d37a372e6b61bcba8b2ebe0741cf4c63b55c99fa402a14a6efc9","bytes":1840895,"mimeType":"image/png","thumbSha256":"0ad364a238342b92edccc1bc583544bf991c3f34529e410745d42ddd4c97ebdb","thumbBytes":459487,"thumbWidth":480,"thumbHeight":480},{"id":"photo-4af52108","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-4af52108","url":"media/albums/album-271b2988/8fc429d9f81cf14f494d.png","thumbUrl":"media/albums/album-271b2988/8fc429d9f81cf14f494d.thumb.png","caption":"","altText":"","tags":[],"width":1024,"height":1024,"takenAt":"2026-11-02T19:01:08.254Z","createdAt":"2026-11-02T19:01:08.254Z","sha256":"8fc429d9f81cf14f494d7d7572ff5ddd533a847061edcfe0c3df2126adad58d4","bytes":2608917,"mimeType":"image/png","thumbSha256":"422bbdacbd31278eb907bf4c54bdbfc62226e6f6e90177e8190835ed2ef3ff33","thumbBytes":576455,"thumbWidth":480,"thumbHeight":480},{"id":"photo-cbc60756","canonicalUrl":"https://linesc.github.io/cwl-webring/api/albums.json#photo-photo-cbc60756","url":"media/albums/album-271b2988/91ef925b5f4e6d7b0590.png","thumbUrl":"media/albums/album-271b2988/91ef925b5f4e6d7b0590.thumb.png","caption":"","altText":"","tags":[],"width":1344,"height":896,"takenAt":"2026-11-02T19:01:08.385Z","createdAt":"2026-11-02T19:01:08.385Z","sha256":"91ef925b5f4e6d7b05905ad75581764bf869208f5e86ef9c3254b2f2ad6e7485","bytes":2644848,"mimeType":"image/png","thumbSha256":"a7124cac90dbbaa737e04affabe46bce335bc4910e875362f88936e9ec180baa","thumbBytes":307660,"thumbWidth":480,"thumbHeight":320}],"createdAt":"2026-11-02T18:59:36.274Z","updatedAt":"2026-11-02T19:02:04.713Z","manifestUrl":"media/albums/album-271b2988/manifest.json","slug":"midjourney-backgrounds","pageUrl":"albums/midjourney-backgrounds/","postToFeed":true,"display":"card"}],"proof":{"type":"Ed25519Signature2020","created":"2026-11-04T17:21:17.454Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"1na2q9FqILAiNf7NqVZDGMwIpujGWQ2v7gYH70WzvmkCK0EyxbPHp7mrqQuHec7rUXnadBl68Cp4Ssc9W_s1DA"}},"items":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-12-09T01:28:54.867Z","items":[],"proof":{"type":"Ed25519Signature2020","created":"2026-12-09T01:28:54.867Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"omELH-18khTFZhH9cn6RM3lQuV4EfxsPHboKcC1jAqpETOegD1tAdQRRQtV4DRECNonqmU0EjVvBppBRrbtTBg"}},"connections":{"schemaVersion":"1.0.0","siteUrl":"https://linesc.github.io/cwl-webring","did":"did:web:linesc.github.io:cwl-webring","updatedAt":"2026-12-09T01:28:54.867Z","friends":[{"id":"friend-56c16b3c","siteUrl":"https://lines2code.com/social","did":"did:web:lines2code.com:social","displayName":"Corey Lines","handle":"my-profile.local","avatarUrl":"https://lines2code.com/social/media/profile/avatar-5dd65baf2b5555728538.png","bio":"Welcome to algorithm free social media! This site is my personal, private and corporation free social media profile, created, organized and published using the free and open source Webring Studio application I created.","relationship":[],"visibility":"public","addedAt":"2026-10-22T13:37:44.811Z"}],"webrings":[{"id":"hosted-fd0be054","name":"Technology Professionals","hubUrl":"https://linesc.github.io/cwl-webring/api/rings/technology-professionals.json","description":"A ring of technology professionals in the wild","joinedAt":"2026-11-04T19:07:06.700Z","memberCount":1,"directoryUrl":"https://linesc.github.io/cwl-webring/rings/technology-professionals/"}],"endorsements":[],"proof":{"type":"Ed25519Signature2020","created":"2026-12-09T01:28:54.867Z","verificationMethod":"did:web:linesc.github.io:cwl-webring#key-1","signatureValue":"n6rxVq7_UhzWzuULvmrUZ0Yk8ohHG6_OzVfB0KIcobCBK9e-ajH0XZTIzPG8EMAqCfSieqGUg9stkVnKS_vkAQ"}}};</script>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.collapse{visibility:collapse}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.col-span-2{grid-column:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.-mt-14{margin-top:-3.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-24{height:6rem}.h-40{height:10rem}.h-44{height:11rem}.h-full{height:100%}.max-h-80{max-height:20rem}.max-h-\[32rem\]{max-height:32rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-24{width:6rem}.w-64{width:16rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink,.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.snap-x{scroll-snap-type:x var(--tw-scroll-snap-strictness)}.snap-start{scroll-snap-align:start}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-all{word-break:break-all}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-cyan-500\/30{border-color:rgba(6,182,212,.3)}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-indigo-500\/30{border-color:rgba(99,102,241,.3)}.border-pink-500\/20{border-color:rgba(236,72,153,.2)}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-teal-500\/30{border-color:rgba(20,184,166,.3)}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/30{background-color:rgba(0,0,0,.3)}.bg-cyan-500\/10{background-color:rgba(6,182,212,.1)}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-indigo-500\/10{background-color:rgba(99,102,241,.1)}.bg-indigo-500\/20{background-color:rgba(99,102,241,.2)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-pink-500\/10{background-color:rgba(236,72,153,.1)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-purple-500\/20{background-color:rgba(168,85,247,.2)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-teal-500\/10{background-color:rgba(20,184,166,.1)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:.75rem}.pb-4{padding-bottom:1rem}.pb-6{padding-bottom:1.5rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-pink-300{--tw-text-opacity:1;color:rgb(249 168 212/var(--tw-text-opacity,1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-50{opacity:.5}.opacity-60{opacity:.6}.opacity-65{opacity:.65}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.opacity-80{opacity:.8}.opacity-85{opacity:.85}.opacity-90{opacity:.9}.opacity-95{opacity:.95}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.\!ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color)!important;--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)!important;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)!important}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:#0f172a}::-webkit-scrollbar-thumb{background:#334155;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#475569}.studio-prose h2{font-size:1.25rem;font-weight:700;margin:.8rem 0 .4rem}.studio-prose h3{font-size:1.1rem;font-weight:700;margin:.7rem 0 .35rem}.studio-prose h4,.studio-prose h5{font-weight:700;margin:.6rem 0 .3rem}.studio-prose p{margin:.4rem 0;line-height:1.6}.studio-prose ul{list-style:disc;padding-left:1.4rem}.studio-prose ol{list-style:decimal;padding-left:1.4rem}.studio-prose a{color:#a5b4fc;text-decoration:underline}.studio-prose blockquote{border-left:3px solid #6366f1;padding-left:.8rem;opacity:.9}.studio-prose code{background:rgba(0,0,0,.35);padding:.1rem .3rem;border-radius:.25rem;font-size:.85em}.studio-prose pre{background:rgba(0,0,0,.35);padding:.6rem .8rem;border-radius:.5rem;overflow-x:auto;margin:.5rem 0}.studio-prose pre code{background:none;padding:0;font-size:.85em}.studio-prose .code-block{margin:.5rem 0;border:1px solid #334155;border-radius:.5rem;overflow:hidden;background:rgba(0,0,0,.35)}.studio-prose .code-block-head{display:flex;align-items:center;justify-content:space-between;padding:.2rem .65rem;background:rgba(148,163,184,.1);border-bottom:1px solid #334155}.studio-prose .code-lang{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:#94a3b8}.studio-prose .code-block pre{margin:0;border-radius:0;background:transparent}.studio-prose table{border-collapse:collapse;margin:.5rem 0}.studio-prose td,.studio-prose th{border:1px solid #334155;padding:.3rem .6rem;text-align:left}.studio-prose hr{border:0;border-top:1px solid #334155;margin:.8rem 0}:where(button,a,input,select,textarea,[tabindex]):focus-visible{outline:2px solid #818cf8;outline-offset:2px}@media (prefers-reduced-motion:reduce){*,:after,:before{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-indigo-400\/50:hover{border-color:rgba(129,140,248,.5)}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.hover\:bg-indigo-500\/30:hover{background-color:rgba(99,102,241,.3)}.hover\:bg-pink-500\/30:hover{background-color:rgba(236,72,153,.3)}.hover\:bg-purple-500\/30:hover{background-color:rgba(168,85,247,.3)}.hover\:bg-white\/15:hover{background-color:hsla(0,0%,100%,.15)}.hover\:bg-white\/20:hover{background-color:hsla(0,0%,100%,.2)}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:opacity-80:hover{opacity:.8}.hover\:opacity-90:hover{opacity:.9}@media (min-width:640px){.sm\:-mt-16{margin-top:-4rem}.sm\:inline{display:inline}.sm\:h-28{height:7rem}.sm\:h-60{height:15rem}.sm\:w-28{width:7rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:gap-5{gap:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:pt-6{padding-top:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style>
   <style>
     body.theme-neo-webring { background: #0f172a; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; }
     body.theme-minimal-zine { background: #fafaf9; color: #1c1917; font-family: Georgia, Cambria, serif; }
@@ -52,14 +68,35 @@
     .prose-block code { background: rgba(0, 0, 0, 0.25); padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.9em; }
     .prose-block pre { background: rgba(0, 0, 0, 0.3); padding: 0.75rem 1rem; border-radius: 0.5rem; overflow-x: auto; margin: 0.75rem 0; }
     .prose-block pre code { background: none; padding: 0; }
+    .prose-block .code-block { margin: 0.75rem 0; border: 1px solid rgba(148, 163, 184, 0.3); border-radius: 0.5rem; overflow: hidden; background: rgba(0, 0, 0, 0.3); }
+    .prose-block .code-block-head { display: flex; align-items: center; justify-content: space-between; padding: 0.25rem 0.75rem; background: rgba(148, 163, 184, 0.12); border-bottom: 1px solid rgba(148, 163, 184, 0.25); }
+    .prose-block .code-lang { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.8; }
+    .prose-block .code-block pre { margin: 0; border-radius: 0; background: transparent; }
     .prose-block table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.95em; }
     .prose-block th, .prose-block td { border: 1px solid rgba(148, 163, 184, 0.35); padding: 0.4rem 0.65rem; text-align: left; }
     .prose-block th { font-weight: 700; background: rgba(148, 163, 184, 0.12); }
     .prose-block hr { border: 0; border-top: 1px solid rgba(148, 163, 184, 0.3); margin: 1rem 0; }
     .album-description { max-width: 48rem; }
-    .post-body > :first-child { margin-top: 0; }
-    .post-body > :last-child { margin-bottom: 0; }
+    .post-body > :first-child, .profile-bio > :first-child { margin-top: 0; }
+    .post-body > :last-child, .profile-bio > :last-child { margin-bottom: 0; }
     .album-description p:first-child, .album-description h2:first-child, .album-description h3:first-child { margin-top: 0.25rem; }
+    body.shell-stack[data-structure="two-equal"] #profile-root,
+    body.shell-stack[data-structure="sidebar-right"] #profile-root,
+    body.shell-stack[data-structure="sidebar-left"] #profile-root { max-width: 78rem; }
+    .page-columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; align-items: start; }
+    .page-col-main, .page-col-aside { min-width: 0; }
+    @media (min-width: 900px) {
+      .page-columns-two-equal { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .page-columns-sidebar-right { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
+      .page-columns-sidebar-left { grid-template-columns: minmax(17rem, 1fr) minmax(0, 2fr); }
+      .page-columns-sidebar-left .page-col-aside { order: -1; }
+    }
+    .page-col-aside .grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .page-col-aside .md\:col-span-2 { grid-column: auto !important; }
+    .page-columns-two-equal .page-col-main .grid,
+    .page-columns-two-equal .page-col-aside .grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .page-columns-two-equal .md\:col-span-2 { grid-column: auto !important; }
+    .page-col-main .prose-block table, .page-col-aside .prose-block table { display: block; overflow-x: auto; max-width: 100%; }
 
     /* Shared template pieces */
     body.tpl-light .text-indigo-300, body.tpl-light .text-emerald-300, body.tpl-light .text-pink-300,
@@ -67,16 +104,16 @@
     body.tpl-light .border-white\/10, body.tpl-light .border-white\/20 { border-color: rgba(0, 0, 0, 0.08); }
     body.tpl-light .bg-white\/10, body.tpl-light .bg-white\/5 { background: rgba(0, 0, 0, 0.05); }
     body.tpl-light .bg-black\/20, body.tpl-light .bg-black\/30 { background: rgba(0, 0, 0, 0.04); }
-    body:not(.shell-stack) #profile-root { max-width: 72rem; }
+    body:not(.shell-stack) #profile-root { max-width: 84rem; }
+    body.shell-rails #profile-root { max-width: 88rem; }
     body.shell-deck #profile-root { max-width: none; }
     .tpl-muted { opacity: 0.65; }
     .tpl-accent { color: var(--accent, var(--tpl-accent)); }
-    .tpl-btn { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.45rem 1rem; border-radius: 9999px; font-weight: 700; font-size: 0.85rem; }
+    .tpl-btn { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.45rem 1rem; border-radius: 9999px; font-weight: 700; font-size: 0.85rem; white-space: nowrap; }
     .tpl-btn-solid { background: var(--accent, var(--tpl-accent)); color: var(--accent-ink, #fff); }
     .tpl-btn-ghost { border: 1px solid var(--tpl-line); }
     .tpl-avatar { border-radius: 9999px; object-fit: cover; flex-shrink: 0; }
-    .tpl-avatar-blank { display: flex; align-items: center; justify-content: center; font-weight: 800; background: var(--accent, var(--tpl-accent)); color: var(--accent-ink, #fff); }
-    .tpl-chip { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 9999px; background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 15%, transparent); color: var(--accent, var(--tpl-accent)); font-weight: 600; }
+    .tpl-chip { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 9999px; background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 15%, transparent); color: var(--accent, var(--tpl-accent)); font-weight: 600; word-break: break-all; }
     .tpl-tabs { display: flex; gap: 0.25rem; overflow-x: auto; border-top: 1px solid var(--tpl-line); padding: 0.25rem 1rem; }
     .tpl-tabs a { padding: 0.6rem 0.9rem; font-weight: 600; font-size: 0.9rem; white-space: nowrap; border-bottom: 3px solid transparent; opacity: 0.75; }
     .tpl-tabs a:hover { opacity: 1; border-bottom-color: var(--accent, var(--tpl-accent)); }
@@ -88,9 +125,14 @@
     .tpl-actions { display: flex; flex-wrap: wrap; gap: 0.25rem; font-size: 0.8rem; font-weight: 600; }
     .tpl-actions a, .tpl-actions button { padding: 0.35rem 0.7rem; border-radius: 0.5rem; opacity: 0.8; }
     .tpl-actions a:hover, .tpl-actions button:hover { opacity: 1; background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 12%, transparent); color: var(--accent, var(--tpl-accent)); }
-    .tpl-comments { margin-top: 0.5rem; display: grid; gap: 0.4rem; font-size: 0.8rem; }
-    .tpl-comments div { padding: 0.45rem 0.7rem; border-radius: 0.9rem; background: color-mix(in srgb, currentColor 6%, transparent); }
+    .tpl-comments { margin-top: 0.5rem; display: grid; gap: 0.45rem; font-size: 0.8rem; }
+    .tpl-event { margin-top: 0.4rem; padding: 0.45rem 0.7rem; border-radius: 0.5rem; border: 1px solid var(--tpl-line); display: grid; gap: 0.15rem; }
+    .wr-comment-card { padding: 0.5rem 0.75rem; border-radius: 0.75rem; background: color-mix(in srgb, currentColor 6%, transparent); border: 1px solid color-mix(in srgb, currentColor 10%, transparent); }
+    .wr-thread-children { margin-top: 0.4rem; margin-left: 0.75rem; padding-left: 0.75rem; border-left: 2px solid color-mix(in srgb, currentColor 16%, transparent); display: grid; gap: 0.4rem; }
+    .wr-thread-slot:empty { display: none; }
     .tpl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.35rem; }
+    @media (max-width: 420px) { .tpl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1200px) { .ip-page .tpl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     .tpl-carousel { display: flex; gap: 0.5rem; overflow-x: auto; scroll-snap-type: x mandatory; }
     .tpl-carousel > * { flex: 0 0 11rem; scroll-snap-align: start; }
     .tpl-tile { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: color-mix(in srgb, currentColor 8%, transparent); }
@@ -106,7 +148,7 @@
     .tpl-album-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.6rem; }
     .tpl-album-head > div { min-width: 0; flex: 1; }
     .tpl-album-head > a { flex-shrink: 0; }
-    .tpl-stats { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: 0.9rem; }
+    .tpl-stats { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; font-size: 0.9rem; }
     .tpl-stats b { font-weight: 800; }
     .wr-site-logo { width: 1.75rem; height: 1.75rem; border-radius: 0.45rem; object-fit: contain; display: inline-block; flex-shrink: 0; }
     .wr-site-logo-lg { width: 2.15rem; height: 2.15rem; }
@@ -116,16 +158,18 @@
     /* Facepace: cover, intro sidebar and post cards */
     body.theme-facepace { --tpl-accent: #3460d4; --tpl-line: #dfe3ea; background: #eef1f6; color: #1c2433; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     body.theme-facepace .card-surface { background: #ffffff; border: 1px solid #dfe3ea; color: #1c2433; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06); }
+    .fp-page { max-width: 78rem; margin: 0 auto; }
     .fp-topbar { display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 1rem; margin-bottom: 1rem; border-radius: 0.75rem; background: linear-gradient(90deg, var(--accent, var(--tpl-accent)), color-mix(in srgb, var(--accent, var(--tpl-accent)) 70%, #0b1020)); color: var(--accent-ink, #fff); font-weight: 800; }
     .fp-topbar .wr-site-logo { width: 1.85rem; height: 1.85rem; border-radius: 0.45rem; }
-    .fp-cover { height: 15rem; background: linear-gradient(120deg, color-mix(in srgb, var(--accent, var(--tpl-accent)) 55%, #fff), #c9d3e6); }
-    .fp-cover img { width: 100%; height: 100%; object-fit: cover; }
-    .fp-id { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem; padding: 0 1.5rem 1rem; margin-top: -3.5rem; }
-    .fp-id .tpl-avatar { width: 9rem; height: 9rem; border: 5px solid #fff; font-size: 3rem; }
-    .fp-id h1 { font-size: 1.9rem; font-weight: 800; line-height: 1.1; }
-    @media (max-width: 640px) { .fp-id { flex-direction: column; align-items: flex-start; gap: 0.5rem; } .fp-id .tpl-avatar { width: 7rem; height: 7rem; } }
+    .fp-cover { height: 15rem; overflow: hidden; }
+    .fp-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fp-id { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem; padding: 1.25rem 1.5rem 1rem; }
+    .fp-id.fp-id-overlap { padding-top: 0; margin-top: -3.5rem; }
+    .fp-id .tpl-avatar { width: 8.5rem; height: 8.5rem; border: 5px solid #fff; font-size: 3rem; }
+    .fp-id h1 { font-size: 1.85rem; font-weight: 800; line-height: 1.15; }
+    @media (max-width: 640px) { .fp-cover { height: 10rem; } .fp-id { flex-direction: column; align-items: flex-start; gap: 0.6rem; padding: 1rem; } .fp-id.fp-id-overlap { margin-top: -2.75rem; } .fp-id .tpl-avatar { width: 6rem; height: 6rem; } .fp-id h1 { font-size: 1.5rem; } }
     .fp-layout { display: grid; gap: 1rem; margin-top: 1rem; }
-    @media (min-width: 900px) { .fp-layout { grid-template-columns: 22rem minmax(0, 1fr); align-items: start; } }
+    @media (min-width: 900px) { .fp-layout { grid-template-columns: minmax(19rem, 23rem) minmax(0, 1fr); align-items: start; } }
     .fp-layout section { margin-bottom: 1rem !important; }
     .fp-layout aside section > h2, .fp-layout main section > h2 { font-size: 1.15rem !important; margin-bottom: 0.6rem !important; }
     .fp-intro { padding: 1rem 1.1rem; border-radius: 0.75rem; }
@@ -135,24 +179,25 @@
     .fp-post .tpl-actions { justify-content: space-around; border-top: 1px solid var(--tpl-line); margin: 0 0.75rem; padding: 0.25rem 0; }
     .fp-post .tpl-actions a, .fp-post .tpl-actions button { flex: 1; text-align: center; }
 
-    /* Tweetdeck: sky blue page, one column per block */
+    /* Tweetdeck: sky blue page, fluid columns on desktop, stacked on mobile */
     body.theme-tweetdeck { --tpl-accent: #2b8fd6; --tpl-line: #d5e6f1; background: #c6e2f4 radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.55) 0 2px, transparent 3px) 0 0 / 46px 46px; color: #22303c; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
     body.theme-tweetdeck .card-surface { background: #ffffff; border: 1px solid #d5e6f1; color: #22303c; }
     .td-deck { display: flex; flex-direction: column; gap: 0.75rem; }
     @media (min-width: 760px) {
       .td-deck { flex-direction: row; align-items: flex-start; overflow-x: auto; padding-bottom: 0.75rem; scroll-snap-type: x proximity; }
-      .td-col { flex: 0 0 22rem; max-height: calc(100vh - 3rem); overflow-y: auto; scroll-snap-align: start; }
+      .td-col { flex: 1 1 22rem; min-width: 21rem; max-width: 34rem; max-height: calc(100vh - 3rem); overflow-y: auto; scroll-snap-align: start; }
     }
-    .td-col { background: #ffffff; border: 1px solid #d5e6f1; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(34, 48, 60, 0.12); }
+    .td-col { background: #ffffff; border: 1px solid #d5e6f1; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(34, 48, 60, 0.12); overflow: hidden; }
     .td-col section { margin: 0 !important; }
     .td-col section > h2 { position: sticky; top: 0; z-index: 1; font-size: 1rem !important; margin: 0 !important; padding: 0.7rem 0.9rem; background: #f3f9fd; border-bottom: 1px solid #d5e6f1; }
     .td-col section > :not(h2) { margin: 0.6rem; }
     .td-col .grid { grid-template-columns: minmax(0, 1fr) !important; }
-    .td-profile { padding-bottom: 0.75rem; }
-    .td-profile .td-banner { height: 6rem; background: linear-gradient(120deg, var(--accent, var(--tpl-accent)), #9fd0f0); }
-    .td-profile .td-banner img { width: 100%; height: 100%; object-fit: cover; }
-    .td-profile .tpl-avatar { width: 4.5rem; height: 4.5rem; border-radius: 0.6rem; border: 3px solid #fff; margin: -2.25rem 0 0 0.9rem; font-size: 1.8rem; }
-    .td-profile .td-body { padding: 0.4rem 0.9rem 0; }
+    .td-profile { padding-bottom: 0.85rem; }
+    .td-profile .td-banner { height: 6.5rem; overflow: hidden; }
+    .td-profile .td-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .td-profile .tpl-avatar { width: 4.5rem; height: 4.5rem; border-radius: 0.6rem; border: 3px solid #fff; margin: 0.9rem 0 0 0.9rem; font-size: 1.8rem; }
+    .td-profile .td-banner + .tpl-avatar { margin-top: -2.25rem; position: relative; }
+    .td-profile .td-body { padding: 0.65rem 0.9rem 0; }
     .tw-row { display: flex; gap: 0.7rem; padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--tpl-line); }
     .tw-row .tpl-avatar { width: 2.6rem; height: 2.6rem; font-size: 1rem; }
     .tw-row .tw-main { min-width: 0; flex: 1; }
@@ -161,32 +206,42 @@
     .tw-row .tpl-actions { margin-top: 0.4rem; margin-left: -0.6rem; }
     body.theme-tweetdeck .tw-row .tpl-avatar { border-radius: 0.4rem; }
 
-    /* XtraSpecial: black timeline between two rails */
+    /* XtraSpecial: responsive black timeline; collapses right rail when empty */
     body.theme-xtraspecial { --tpl-accent: #3d9df2; --tpl-line: #2b2f33; background: #000000; color: #e9ecef; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     body.theme-xtraspecial .card-surface { background: #0d0f11; border: 1px solid #2b2f33; color: #e9ecef; }
     .xs-rails { display: grid; gap: 1rem; }
-    @media (min-width: 1000px) { .xs-rails { grid-template-columns: 13rem minmax(0, 38rem) minmax(0, 20rem); justify-content: center; align-items: start; } }
+    @media (min-width: 960px) {
+      .xs-rails { grid-template-columns: 13.5rem minmax(0, 48rem) minmax(16rem, 22rem); justify-content: center; align-items: start; }
+      .xs-rails.xs-rails-2col { grid-template-columns: 13.5rem minmax(0, 58rem); max-width: 74rem; margin: 0 auto; }
+    }
     .xs-left { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
-    @media (min-width: 1000px) { .xs-left { position: sticky; top: 1rem; flex-direction: column; align-items: stretch; } }
-    .xs-left a.xs-nav { padding: 0.6rem 1rem; border-radius: 9999px; font-size: 1.05rem; font-weight: 600; }
+    @media (min-width: 960px) { .xs-left { position: sticky; top: 1rem; flex-direction: column; align-items: stretch; } }
+    .xs-left a.xs-nav { padding: 0.55rem 0.95rem; border-radius: 9999px; font-size: 1rem; font-weight: 600; }
     .xs-left a.xs-nav:hover { background: #16181c; }
-    .xs-mark { display: inline-flex; align-items: center; padding: 0.25rem 0.75rem; }
+    .xs-mark { display: inline-flex; align-items: center; padding: 0.25rem 0.6rem; }
     .xs-center { border-left: 1px solid var(--tpl-line); border-right: 1px solid var(--tpl-line); min-width: 0; }
     .xs-center section { margin: 0 !important; border-bottom: 1px solid var(--tpl-line); }
     .xs-center section > h2 { font-size: 1.15rem !important; margin: 0 !important; padding: 0.8rem 1rem; }
     .xs-center section > :not(h2) { margin: 0 0.75rem 0.75rem; }
     .xs-center section > .xs-feed { margin: 0; }
-    .xs-head .xs-banner { height: 12rem; background: linear-gradient(120deg, #1b2733, color-mix(in srgb, var(--accent, var(--tpl-accent)) 40%, #000)); }
-    .xs-head .xs-banner img { width: 100%; height: 100%; object-fit: cover; }
-    .xs-head .xs-id { display: flex; justify-content: space-between; align-items: flex-end; padding: 0 1rem; margin-top: -4.25rem; }
-    .xs-head .tpl-avatar { width: 8.5rem; height: 8.5rem; border: 4px solid #000; font-size: 3rem; }
+    .xs-head .xs-banner { height: 13rem; overflow: hidden; }
+    .xs-head .xs-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .xs-head .xs-id { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem; padding: 1rem 1rem 0; }
+    .xs-head .xs-id.xs-id-overlap { padding-top: 0; margin-top: -4rem; }
+    .xs-head .tpl-avatar { width: 8rem; height: 8rem; border: 4px solid #000; font-size: 3rem; position: relative; }
     .xs-head .tpl-btn-ghost { border-color: #536471; }
+    @media (max-width: 640px) {
+      .xs-center { border-left: 0; border-right: 0; }
+      .xs-head .xs-banner { height: 9rem; }
+      .xs-head .tpl-avatar { width: 5.5rem; height: 5.5rem; }
+      .xs-head .xs-id.xs-id-overlap { margin-top: -2.75rem; }
+    }
     .xs-right { display: grid; gap: 1rem; min-width: 0; }
-    @media (min-width: 1000px) { .xs-right { position: sticky; top: 1rem; } }
-    .xs-right section { margin: 0 !important; padding: 0.8rem; border-radius: 1rem; background: #16181c; }
+    @media (min-width: 960px) { .xs-right { position: sticky; top: 1rem; } }
+    .xs-right section { margin: 0 !important; padding: 0.85rem; border-radius: 1rem; background: #16181c; }
     .xs-right section > h2 { font-size: 1.15rem !important; margin-bottom: 0.6rem !important; }
     .xs-right .grid { grid-template-columns: minmax(0, 1fr) !important; }
-    .xs-center .tw-row { padding: 0.8rem 1rem; }
+    .xs-center .tw-row { padding: 0.85rem 1rem; }
     .xs-center .tpl-tabs { border-bottom: 1px solid var(--tpl-line); }
 
     .album-peek { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 0.6rem; background: rgba(128, 128, 128, 0.2); }
@@ -206,14 +261,18 @@
     .album-badge { position: absolute; top: 0.4rem; right: 0.4rem; padding: 0.1rem 0.4rem; border-radius: 0.4rem; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 0.75rem; font-weight: 700; pointer-events: none; }
     .album-tile-link { display: block; width: 100%; height: 100%; }
 
-    /* Instapick: stats header, highlights, square grid */
+    /* Instapick: fluid responsive stats header, highlights, square grid */
     body.theme-instapick { --tpl-accent: #d6337a; --tpl-line: #e3e3e3; background: #ffffff; color: #1f1f1f; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     body.theme-instapick .card-surface { background: #ffffff; border: 1px solid #e3e3e3; color: #1f1f1f; }
-    .ip-page { max-width: 58rem; margin: 0 auto; }
-    .ip-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem 2.5rem; align-items: center; padding: 1rem 0 1.5rem; }
-    .ip-ring { padding: 4px; border-radius: 9999px; background: conic-gradient(from 200deg, #ffb347, #ff4f81, #7b5cff, #ffb347); }
+    .ip-page { max-width: 72rem; margin: 0 auto; }
+    .ip-banner { height: 12rem; border-radius: 0.9rem; overflow: hidden; margin-bottom: 1rem; }
+    .ip-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ip-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem 2.25rem; align-items: center; padding: 0.75rem 0 1.5rem; }
+    .ip-head.ip-head-no-avatar { grid-template-columns: minmax(0, 1fr); }
+    .ip-ring { padding: 4px; border-radius: 9999px; background: conic-gradient(from 200deg, #ffb347, #ff4f81, #7b5cff, #ffb347); justify-self: start; }
     .ip-ring .tpl-avatar { width: 8.5rem; height: 8.5rem; border: 4px solid #fff; font-size: 3rem; }
-    @media (max-width: 640px) { .ip-ring .tpl-avatar { width: 5.5rem; height: 5.5rem; } .ip-head { gap: 1rem; } }
+    @media (max-width: 640px) { .ip-banner { height: 8.5rem; } .ip-ring .tpl-avatar { width: 5.5rem; height: 5.5rem; } .ip-head { gap: 1rem; } }
+    @media (max-width: 480px) { .ip-head { grid-template-columns: minmax(0, 1fr); } }
     .ip-highlights { display: flex; gap: 1.25rem; overflow-x: auto; padding: 0.5rem 0 1.25rem; }
     .ip-highlights a { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; width: 5rem; flex-shrink: 0; font-size: 0.75rem; font-weight: 600; text-align: center; }
     .ip-highlights span.ip-bubble { width: 4.5rem; height: 4.5rem; border-radius: 9999px; padding: 3px; border: 1px solid #d8d8d8; overflow: hidden; }
@@ -222,14 +281,24 @@
     .ip-page section > h2 { font-size: 1rem !important; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; }
     .ip-page .tpl-grid { gap: 0.25rem; }
 
-    /* Tik Talk: dark reel of tall cards */
+    /* Tik Talk: mobile-first vertical reel; balanced 2-column profile + reel on desktop */
     body.theme-tiktalk { --tpl-accent: #ff3b6b; --tpl-accent-2: #2ee6e6; --tpl-line: #26262c; background: #0b0b0f; color: #f2f2f2; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
     body.theme-tiktalk .card-surface { background: #15151b; border: 1px solid #26262c; color: #f2f2f2; }
-    .tt-page { max-width: 34rem; margin: 0 auto; }
-    .tt-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.6rem; padding: 1rem 0 1.5rem; }
+    .tt-page { max-width: 70rem; margin: 0 auto; }
+    .tt-banner { height: 10rem; border-radius: 0.9rem; overflow: hidden; margin-bottom: 1rem; }
+    .tt-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .tt-layout { display: grid; gap: 1.5rem; max-width: 38rem; margin: 0 auto; }
+    @media (min-width: 960px) {
+      .tt-layout { max-width: none; grid-template-columns: minmax(18rem, 23rem) minmax(0, 1fr); align-items: start; }
+      .tt-head { position: sticky; top: 1rem; align-items: flex-start !important; text-align: left !important; padding: 1.25rem !important; border-radius: 1rem; background: #15151b; border: 1px solid var(--tpl-line); }
+      .tt-head .tpl-stats { justify-content: flex-start !important; }
+      .tt-head .tt-actions-row { justify-content: flex-start !important; }
+    }
+    .tt-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.6rem; padding: 1rem 0 1.25rem; min-width: 0; }
     .tt-head .tpl-avatar { width: 6.5rem; height: 6.5rem; font-size: 2.5rem; box-shadow: -3px 0 0 var(--tpl-accent-2), 3px 0 0 var(--accent, var(--tpl-accent)); }
     .tt-head h1 { font-size: 1.35rem; font-weight: 800; }
     .tt-head .tpl-stats { justify-content: center; }
+    .tt-main { min-width: 0; }
     .tt-reel { height: min(80vh, 46rem); overflow-y: auto; scroll-snap-type: y mandatory; border-radius: 1rem; background: #000; scrollbar-width: none; }
     .tt-reel::-webkit-scrollbar { display: none; }
     .tt-card { position: relative; height: min(80vh, 46rem); scroll-snap-align: start; overflow: hidden; display: flex; align-items: center; justify-content: center; }
@@ -293,7 +362,7 @@
   </style>
 </head>
 <body class="theme-neo-webring shell-stack min-h-screen antialiased pb-20" data-font="sans" data-banner="tall" data-accent style="--accent: #6366f1; --accent-ink: #ffffff">
-  <div id="profile-root" class="max-w-5xl mx-auto px-4 sm:px-6 pt-6"></div>
+  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"></div>
 
   <script>
     (async function() {
@@ -411,12 +480,19 @@
             continue;
         }
         if (/^```/.test(line)) {
+            const langMatch = /^```([A-Za-z0-9_+.-]{1,24})\s*$/.exec(line);
+            const lang = langMatch ? langMatch[1] : '';
             const code = [];
             i++;
             while (i < lines.length && !/^```/.test(lines[i]))
                 code.push(lines[i++]);
             i++;
-            html.push(`<pre><code>${code.join('\n')}</code></pre>`);
+            if (lang) {
+                html.push(`<div class="code-block"><div class="code-block-head"><span class="code-lang">${lang}</span></div><pre><code class="lang-${lang}">${code.join('\n')}</code></pre></div>`);
+            }
+            else {
+                html.push(`<pre><code>${code.join('\n')}</code></pre>`);
+            }
             continue;
         }
         const heading = /^(#{1,4})\s+(.*)$/.exec(line);
@@ -485,19 +561,55 @@
         .replace(/\n{3,}/g, '\n\n')
         .trim();
 };
+      const formatRelativeTime = function formatRelativeTime(iso) {
+    const t = Date.parse(iso);
+    if (Number.isNaN(t))
+        return '';
+    const seconds = Math.max(0, Math.floor((Date.now() - t) / 1000));
+    if (seconds < 60)
+        return 'just now';
+    const minutes = Math.floor(seconds / 60);
+    if (minutes < 60)
+        return `${minutes}m ago`;
+    const hours = Math.floor(minutes / 60);
+    if (hours < 24)
+        return `${hours}h ago`;
+    const days = Math.floor(hours / 24);
+    if (days < 7)
+        return `${days}d ago`;
+    const weeks = Math.floor(days / 7);
+    if (days < 30)
+        return `${weeks}w ago`;
+    const months = Math.max(1, Math.floor(days / 30));
+    if (days < 365)
+        return `${months}mo ago`;
+    const years = Math.max(1, Math.floor(days / 365));
+    return `${years}y ago`;
+};
+      function relTimeTag(iso) {
+        if (!iso) return '';
+        const rel = formatRelativeTime(String(iso));
+        if (!rel) return '';
+        const d = new Date(iso);
+        const full = isNaN(d.getTime()) ? '' : d.toLocaleString();
+        return '<time class="rel-time" data-iso="' + esc(iso) + '" datetime="' + esc(iso) + '" title="' + esc(full) + '">' + esc(rel) + '</time>';
+      }
       const DEFAULT_LAYOUT = [{"id":"default-albums","type":"albums","visible":true,"options":{"style":"grid"}},{"id":"default-items","type":"items","visible":true,"options":{"kinds":["post","like","share","recommendation","comment"]}},{"id":"default-friends","type":"friends","visible":true,"options":{}},{"id":"default-guestbook","type":"guestbook","visible":true,"options":{}}];
 
       // Look & feel (also set on <body> at publish; re-applied in case live profile.json differs)
+      const ALLOWED_STRUCTURES = ['two-equal', 'sidebar-right', 'sidebar-left'];
       function applyAppearance(a) {
         a = a || {};
         const body = document.body;
         const set = (key, value) => value ? body.setAttribute('data-' + key, value) : body.removeAttribute('data-' + key);
-        set('font', a.font && a.font !== 'theme' ? a.font : '');
-        set('corners', a.corners && a.corners !== 'rounded' ? a.corners : '');
+        const allow = (v, list) => (typeof v === 'string' && list.includes(v) ? v : '');
+        set('font', allow(a.font, ['sans', 'serif', 'rounded', 'mono']));
+        set('corners', allow(a.corners, ['sharp', 'soft']));
         set('surface', a.surface === 'flat' ? 'flat' : '');
-        set('banner', a.bannerHeight && a.bannerHeight !== 'medium' ? a.bannerHeight : '');
+        set('banner', allow(a.bannerHeight, ['short', 'tall']));
         set('avatar', a.avatarShape === 'circle' ? 'circle' : '');
-        set('background', a.background && a.background !== 'theme' ? a.background : '');
+        set('background', allow(a.background, ['gradient', 'banner-blur']));
+        set('structure', allow(a.pageStructure, ALLOWED_STRUCTURES));
         if (/^#[0-9a-fA-F]{6}$/.test(a.accent || '')) {
           const n = parseInt(a.accent.slice(1), 16);
           const luminance = (0.2126 * (n >> 16 & 255) + 0.7152 * (n >> 8 & 255) + 0.0722 * (n & 255)) / 255;
@@ -531,16 +643,20 @@
     catch (e) {
         host = '';
     }
-    const handle = host ? '@' + host : '';
+    const rawHandle = String(profile.handle || '').trim();
+    const handle = rawHandle ? (rawHandle.startsWith('@') ? rawHandle : '@' + rawHandle) : (host ? '@' + host : '');
     const name = esc(profile.displayName);
     const formatDate = (iso) => {
         const d = new Date(iso);
         return isNaN(d.getTime()) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
     };
+    const renderTime = (iso) => (ctx.relTimeTag ? ctx.relTimeTag(iso) : esc(formatDate(iso)));
     const avatar = (cls) => profile.avatarUrl
         ? '<img src="' + safeUrl(profile.avatarUrl) + '" alt="" class="profile-avatar tpl-avatar ' + cls + '" />'
-        : '<div class="profile-avatar tpl-avatar tpl-avatar-blank ' + cls + '">' + esc(String(profile.displayName || '?').charAt(0)) + '</div>';
-    const banner = (cls) => '<div class="profile-banner ' + cls + '">' + (profile.bannerUrl ? '<img src="' + safeUrl(profile.bannerUrl) + '" alt="" />' : '') + '</div>';
+        : '';
+    const banner = (cls) => profile.bannerUrl
+        ? '<div class="profile-banner ' + cls + '"><img src="' + safeUrl(profile.bannerUrl) + '" alt="" /></div>'
+        : '';
     const photoCount = ctx.albums.reduce((n, a) => n + (a.photos || []).length, 0);
     const postCount = ctx.items.length;
     const friendCount = ctx.friends.length;
@@ -577,6 +693,56 @@
             '<a href="' + link('share', item.targetUrl, item.title, item.mediaUrl, item.category) + '">↻ ' + (labels ? 'Share' : '') + '</a>' +
             live + '<button type="button" data-open-post="' + esc(item.id) + '" aria-label="Open post">⤢ ' + (labels ? 'Open' : '') + '</button></div>';
     };
+    // Events (posts with event details): when, where and a link
+    const eventBlock = (item) => {
+        const ev = item.type === 'post' && item.event && typeof item.event === 'object' ? item.event : null;
+        if (!ev || !ev.startsAt)
+            return '';
+        const s = new Date(ev.startsAt);
+        if (isNaN(s.getTime()))
+            return '';
+        const e = ev.endsAt ? new Date(ev.endsAt) : null;
+        let when;
+        if (ev.allDay) {
+            const o = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' };
+            when = s.toLocaleDateString(undefined, o) + (e && String(ev.endsAt).slice(0, 10) !== String(ev.startsAt).slice(0, 10) ? ' – ' + e.toLocaleDateString(undefined, o) : ' (all day)');
+        }
+        else {
+            when = s.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+            if (e && !isNaN(e.getTime())) {
+                when += ' – ' + (e.toDateString() === s.toDateString()
+                    ? e.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+                    : e.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }));
+            }
+        }
+        return '<div class="tpl-event text-sm mt-1">' +
+            '<p>📅 ' + esc(when) + '</p>' +
+            (ev.location ? '<p>📍 ' + esc(ev.location) + '</p>' : '') +
+            (ev.url ? '<p>🔗 <a href="' + safeUrl(ev.url) + '" target="_blank" rel="noopener noreferrer" class="underline">Event link</a></p>' : '') +
+            '</div>';
+    };
+    // Vouches (posts with vouch details): who and what kind
+    const vouchBlock = (item) => {
+        const v = item.type === 'post' && item.vouch && typeof item.vouch === 'object' ? item.vouch : null;
+        if (!v || !v.subjectDid || !v.subjectSiteUrl)
+            return '';
+        let name = v.subjectName || '';
+        if (!name && Array.isArray(ctx.friends)) {
+            const f = ctx.friends.find((c) => c.did === v.subjectDid || String(c.siteUrl || '').replace(/\/+$/, '') === String(v.subjectSiteUrl).replace(/\/+$/, ''));
+            if (f && f.displayName)
+                name = f.displayName;
+        }
+        if (!name) {
+            try {
+                name = new URL(v.subjectSiteUrl).hostname;
+            }
+            catch {
+                name = v.subjectDid;
+            }
+        }
+        const detail = v.kind === 'skill' ? 'skill: ' + (v.skill || '') : v.kind === 'worked-with' ? 'worked with' : 'met';
+        return '<div class="tpl-event text-sm mt-1"><p>🤝 Vouches for <a href="' + safeUrl(v.subjectSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="underline">' + esc(name) + '</a>: ' + esc(detail) + '</p></div>';
+    };
     const itemBody = (item) => {
         const isSelfPost = item.type === 'post' && (!item.targetUrl || item.targetUrl === item.canonicalUrl);
         const r = reactions(item.canonicalUrl);
@@ -591,19 +757,25 @@
             ? '<p class="text-xs tpl-muted">' + (item.type === 'comment' ? 'Replying to' : 'Source') + ': <a href="' + safeUrl(item.targetAuthorUrl || item.targetUrl) + '" target="_blank" rel="noopener noreferrer" class="underline">' + esc(item.targetAuthorName) + '</a></p>'
             : '';
         const stars = item.rating && item.type !== 'post' && item.type !== 'comment' ? ' ' + '★'.repeat(Math.min(5, Math.max(1, Number(item.rating) || 5))) : '';
-        return title + source +
-            (item.type === 'post' && item.commentary
-                ? '<div class="prose-block post-body text-sm mt-1">' + ctx.renderMarkdown(item.commentary) + '</div>'
-                : item.commentary ? '<p class="text-sm mt-1 whitespace-pre-line">' + esc(item.commentary) + stars + '</p>' : stars ? '<p class="text-sm">' + stars + '</p>' : '') +
+        return title + source + eventBlock(item) + vouchBlock(item) +
+            (item.commentary
+                ? '<div class="prose-block post-body text-sm mt-1">' + ctx.renderMarkdown(item.commentary) + '</div>' + (stars ? '<p class="text-sm mt-1">' + stars + '</p>' : '')
+                : stars ? '<p class="text-sm">' + stars + '</p>' : '') +
             (item.mediaUrl ? '<img src="' + safeUrl(item.mediaUrl) + '" alt="" class="tpl-media" />' : '') +
             ((item.tags || []).length ? '<p class="text-xs tpl-accent mt-1">' + item.tags.map((t) => '#' + esc(t)).join(' ') + '</p>' : '') +
             (r.endorsements.length ? '<p class="text-xs tpl-muted mt-1">↻ ' + r.endorsements.map((e) => esc(e.authorName)).join(', ') + '</p>' : '') +
-            (r.comments.length
-                ? '<div class="tpl-comments">' + r.comments.map((c) => '<div><a href="' + safeUrl(c.authorSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="font-bold tpl-accent">' + esc(c.authorName) + '</a> ' + esc(c.commentary || '') + '</div>').join('') + '</div>'
-                : '') +
+            (ctx.renderThreadSection ? ctx.renderThreadSection(item, true) : '') +
             '<div id="live-comments-' + esc(item.id) + '" class="hidden mt-2"></div>';
     };
-    const typeLabel = (item) => esc(TYPE_LABELS[item.type] || item.type);
+    const typeLabel = (item) => {
+        if (item.type === 'post' && item.event)
+            return 'Event';
+        if (item.type === 'post' && item.listing)
+            return (item.listing.kind === 'ask' ? 'Ask' : 'Offer') + (item.listing.status === 'closed' ? ' · closed' : '');
+        if (item.type === 'post' && item.vouch)
+            return 'Vouch';
+        return esc(TYPE_LABELS[item.type] || item.type);
+    };
     // Short text for tiles and reel cards: posts are Markdown, so drop the markers
     const snippet = (item) => (item.type === 'post' ? ctx.markdownToPlainText(item.commentary || '') : String(item.commentary || ''));
     const edited = (item) => {
@@ -626,16 +798,16 @@
         open: albumOpenAttrs(a),
     });
     const albumPostCard = (a) => '<article class="card-surface fp-post"><div class="fp-post-head">' + avatar('w-10 h-10 text-base') +
-        '<div><p class="font-bold text-sm">' + name + ' <span class="tpl-muted font-normal">posted an album</span></p><p class="text-xs tpl-muted">' + esc(formatDate(a.createdAt)) + '</p></div></div>' +
+        '<div><p class="font-bold text-sm">' + name + ' <span class="tpl-muted font-normal">posted an album</span></p><p class="text-xs tpl-muted">' + renderTime(a.createdAt) + '</p></div></div>' +
         '<div class="fp-post-body">' + albumPostBody(a) + '</div></article>';
-    const albumTweetRow = (a) => '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · posted an album · ' + esc(formatDate(a.createdAt)) + '</span></div>' +
+    const albumTweetRow = (a) => '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · posted an album · ' + renderTime(a.createdAt) + '</span></div>' +
         albumPostBody(a) + '</div></article>';
     const postCard = (item) => item.type === 'album' ? albumPostCard(item.album) :
         '<article class="card-surface fp-post"><div class="fp-post-head">' + avatar('w-10 h-10 text-base') +
-            '<div><p class="font-bold text-sm">' + name + '</p><p class="text-xs tpl-muted">' + esc(formatDate(item.createdAt)) + ' · ' + typeLabel(item) + (item.category && item.category !== 'general' ? ' · ' + esc(item.category) : '') + edited(item) + '</p></div></div>' +
+            '<div><p class="font-bold text-sm">' + name + '</p><p class="text-xs tpl-muted">' + renderTime(item.createdAt) + ' · ' + typeLabel(item) + (item.category && item.category !== 'general' ? ' · ' + esc(item.category) : '') + edited(item) + '</p></div></div>' +
             '<div class="fp-post-body">' + itemBody(item) + '</div>' + itemActions(item, true) + '</article>';
     const tweetRow = (item) => item.type === 'album' ? albumTweetRow(item.album) :
-        '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · ' + esc(formatDate(item.createdAt)) + edited(item) + '</span>' +
+        '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · ' + renderTime(item.createdAt) + edited(item) + '</span>' +
             (item.type !== 'post' ? '<span class="tpl-chip">' + typeLabel(item) + '</span>' : '') + '</div>' + itemBody(item) + itemActions(item, false) + '</div></article>';
     const itemTile = (item) => {
         if (item.type === 'album')
@@ -735,20 +907,28 @@
         ? '<img class="wr-site-logo' + (cls ? ' ' + cls : '') + '" src="' + esc(ctx.webringLogoUrl) + '" alt="Webring" title="Webring Social Media Site" />'
         : '';
     if (shell === 'sidebar') {
+        const hasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
         const header = '<div class="card-surface rounded-xl overflow-hidden">' + banner('fp-cover') +
-            '<div class="fp-id">' + avatar('') + '<div class="flex-1 min-w-0 pb-2"><h1>' + name + '</h1><p class="text-sm tpl-muted font-semibold">' + friendCount + ' friends' + (profile.tagline ? ' · ' + esc(profile.tagline) : '') + '</p></div>' +
-            '<div class="flex flex-wrap gap-2 pb-2">' + addFriend('tpl-btn-solid') + jsonLink + '</div></div>' + tabs('', rendered) + '</div>';
-        const intro = '<section class="card-surface fp-intro mb-4"><h2 class="text-lg font-bold mb-2">Intro</h2>' +
-            (profile.bio ? '<p class="text-sm text-center mb-2">' + esc(profile.bio) + '</p>' : '') + meta() + interests + '<p class="mt-3">' + didChip + '</p></section>';
-        return wrap('<div class="fp-topbar">' + logoImg('') + name + '</div>' +
+            '<div class="fp-id' + (hasBannerAndAvatar ? ' fp-id-overlap' : '') + '">' + avatar('') +
+            '<div class="flex-1 min-w-0 pb-1"><h1>' + name + '</h1>' +
+            (handle ? '<p class="text-xs tpl-muted">' + esc(handle) + '</p>' : '') +
+            '<p class="text-sm tpl-muted font-semibold mt-0.5">' + friendCount + ' friends' + (profile.tagline ? ' · ' + esc(profile.tagline) : '') + '</p></div>' +
+            '<div class="flex flex-wrap gap-2 pb-1">' + addFriend('tpl-btn-solid') + jsonLink + '</div></div>' + tabs('', rendered) + '</div>';
+        const introBody = (profile.bio ? '<div class="prose-block profile-bio text-sm mb-2">' + ctx.renderMarkdown(profile.bio) + '</div>' : '') +
+            (profile.now && profile.now.text ? '<p class="text-xs mb-2"><strong>Now:</strong> ' + esc(profile.now.text) + '</p>' : '') +
+            meta() + interests + '<p class="mt-3">' + didChip + '</p>';
+        const intro = '<section class="card-surface fp-intro mb-4"><h2 class="text-lg font-bold mb-2">Intro</h2>' + introBody + '</section>';
+        return wrap('<div class="fp-page"><div class="fp-topbar">' + logoImg('') + name + '</div>' +
             ctx.webringBars + header + ctx.headerAdHtml +
-            '<div class="fp-layout"><aside data-region="aside">' + intro + asideHtml + '</aside><main data-region="main">' + mainHtml + ctx.footerAdHtml + '</main></div>' + ctx.footerHtml);
+            '<div class="fp-layout"><aside data-region="aside">' + intro + asideHtml + '</aside><main data-region="main">' + mainHtml + ctx.footerAdHtml + '</main></div>' + ctx.footerHtml + '</div>');
     }
     if (shell === 'deck') {
         const profileColumn = '<div class="td-col td-profile" data-region="profile">' + banner('td-banner') + avatar('') +
-            '<div class="td-body"><div class="wr-site-brand">' + logoImg('') + '<h1 class="text-xl font-extrabold">' + name + '</h1></div><p class="text-sm tpl-muted">' + esc(handle) + '</p>' +
+            '<div class="td-body"><div class="wr-site-brand">' + logoImg('') + '<h1 class="text-xl font-extrabold">' + name + '</h1></div>' +
+            (handle ? '<p class="text-sm tpl-muted">' + esc(handle) + '</p>' : '') +
             (profile.tagline ? '<p class="text-sm font-semibold mt-1">' + esc(profile.tagline) + '</p>' : '') +
-            (profile.bio ? '<p class="text-sm mt-2">' + esc(profile.bio) + '</p>' : '') + meta() + interests +
+            (profile.bio ? '<div class="prose-block profile-bio text-sm mt-2">' + ctx.renderMarkdown(profile.bio) + '</div>' : '') +
+            (profile.now && profile.now.text ? '<p class="text-xs mt-1.5"><strong>Now:</strong> ' + esc(profile.now.text) + '</p>' : '') + meta() + interests +
             '<div class="mt-3">' + stats([[postCount, 'Posts'], [photoCount, 'Photos'], [friendCount, 'Friends']]) + '</div>' +
             '<div class="flex flex-wrap gap-2 mt-3">' + addFriend('tpl-btn-solid') + jsonLink + '</div><p class="mt-3 text-xs">' + didChip + '</p>' +
             ctx.headerAdHtml + ctx.inFeedAdHtml + ctx.footerAdHtml + '</div></div>';
@@ -757,23 +937,38 @@
             (ctx.olderPostsHtml ? '<div class="td-col" data-region="column">' + ctx.olderPostsHtml + '</div>' : '') + '</div>' + ctx.footerHtml);
     }
     if (shell === 'rails') {
+        const hasRightRail = Boolean(ctx.webringBars || asideHtml);
+        const hasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
         const left = '<nav class="xs-left" data-region="nav"><span class="xs-mark">' + logoImg('wr-site-logo-lg') + '</span>' +
             rendered.map((r) => '<a class="xs-nav" href="#' + r.id + '">' + esc(typeof r.block.title === 'string' && r.block.title ? r.block.title : BLOCK_TABS[r.block.type] || r.block.type) + '</a>').join('') +
             addFriend('tpl-btn-solid justify-center') + '</nav>';
-        const header = '<div class="xs-head">' + banner('xs-banner') + '<div class="xs-id">' + avatar('') + '<div class="flex gap-2 pb-2">' + jsonLink + addFriend('tpl-btn-solid') + '</div></div>' +
-            '<div class="px-4 pt-3 pb-3"><h1 class="text-xl font-extrabold">' + name + '</h1><p class="tpl-muted text-sm">' + esc(handle) + '</p>' +
-            (profile.bio ? '<p class="mt-3 text-[15px]">' + esc(profile.bio) + '</p>' : '') + meta() + interests +
-            '<div class="mt-3 text-sm">' + stats([[friendCount, 'Friends'], [postCount, 'Posts'], [photoCount, 'Photos']]) + '</div></div>' + tabs('', main) + '</div>';
-        return wrap('<div class="xs-rails">' + left +
+        const header = '<div class="xs-head">' + banner('xs-banner') +
+            '<div class="xs-id' + (hasBannerAndAvatar ? ' xs-id-overlap' : '') + '">' + avatar('') +
+            '<div class="flex flex-wrap gap-2 pb-1 ml-auto">' + jsonLink + addFriend('tpl-btn-solid') + '</div></div>' +
+            '<div class="px-4 pt-3 pb-3"><h1 class="text-xl font-extrabold">' + name + '</h1>' +
+            (handle ? '<p class="tpl-muted text-sm">' + esc(handle) + '</p>' : '') +
+            (profile.tagline ? '<p class="mt-1.5 text-sm font-semibold">' + esc(profile.tagline) + '</p>' : '') +
+            (profile.bio ? '<div class="prose-block profile-bio mt-2.5 text-[15px]">' + ctx.renderMarkdown(profile.bio) + '</div>' : '') +
+            meta() + interests +
+            '<div class="mt-3 text-sm">' + stats([[friendCount, 'Friends'], [postCount, 'Posts'], [photoCount, 'Photos']]) + '</div>' +
+            '<p class="mt-2.5">' + didChip + '</p></div>' + tabs('', main) + '</div>';
+        return wrap('<div class="xs-rails' + (hasRightRail ? '' : ' xs-rails-2col') + '">' + left +
             '<main class="xs-center" data-region="main">' + header + ctx.headerAdHtml + mainHtml + ctx.footerAdHtml + '</main>' +
-            '<aside class="xs-right" data-region="aside">' + ctx.webringBars + asideHtml + '</aside></div>' + ctx.footerHtml);
+            (hasRightRail ? '<aside class="xs-right" data-region="aside">' + ctx.webringBars + asideHtml + '</aside>' : '') +
+            '</div>' + ctx.footerHtml);
     }
     if (shell === 'grid') {
-        const header = '<div class="ip-head"><div class="ip-ring">' + avatar('') + '</div><div class="min-w-0">' +
-            '<div class="flex flex-wrap items-center gap-3">' + logoImg('') + '<h1 class="text-xl">' + esc(handle || profile.displayName) + '</h1>' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
+        const avatarHtml = avatar('');
+        const header = banner('ip-banner') +
+            '<div class="ip-head' + (avatarHtml ? '' : ' ip-head-no-avatar') + '">' +
+            (avatarHtml ? '<div class="ip-ring">' + avatarHtml + '</div>' : '') +
+            '<div class="min-w-0">' +
+            '<div class="flex flex-wrap items-center gap-3">' + logoImg('') + '<h1 class="text-xl font-bold">' + esc(handle || profile.displayName) + '</h1>' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
             '<div class="mt-3">' + stats([[postCount, 'posts'], [photoCount, 'photos'], [friendCount, 'friends']]) + '</div>' +
-            '<p class="font-bold mt-3">' + name + '</p>' + (profile.tagline ? '<p class="text-sm tpl-muted">' + esc(profile.tagline) + '</p>' : '') +
-            (profile.bio ? '<p class="text-sm mt-1 whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') + meta() + '</div></div>';
+            '<p class="font-bold mt-3">' + name + '</p>' +
+            (profile.tagline ? '<p class="text-sm tpl-muted">' + esc(profile.tagline) + '</p>' : '') +
+            (profile.bio ? '<div class="prose-block profile-bio text-sm mt-1">' + ctx.renderMarkdown(profile.bio) + '</div>' : '') +
+            meta() + interests + '<p class="mt-2.5">' + didChip + '</p></div></div>';
         const highlights = ctx.albums.length
             ? '<div class="ip-highlights" data-region="highlights">' + ctx.albums.map((a) => {
                 const cover = albumCover(a);
@@ -785,12 +980,18 @@
     }
     // reel
     const likeCount = ctx.endorsementCount;
-    const header = '<div class="tt-head">' + logoImg('') + avatar('') + '<h1>' + esc(handle || profile.displayName) + '</h1><p class="text-sm tpl-muted">' + name + '</p>' +
+    const header = '<div class="tt-head">' + logoImg('') + avatar('') +
+        '<h1>' + esc(handle || profile.displayName) + '</h1>' +
+        '<p class="text-sm font-semibold">' + name + '</p>' +
+        (profile.tagline ? '<p class="text-xs tpl-muted">' + esc(profile.tagline) + '</p>' : '') +
         stats([[friendCount, 'Friends'], [likeCount, 'Likes'], [postCount, 'Posts']]) +
-        '<div class="flex flex-wrap justify-center gap-2">' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
-        (profile.bio ? '<p class="text-sm max-w-md">' + esc(profile.bio) + '</p>' : '') + meta() + '</div>';
-    return wrap('<div class="tt-page">' + ctx.webringBars + header + ctx.headerAdHtml +
-        '<div data-region="main">' + mainHtml + '</div><div data-region="aside">' + asideHtml + '</div>' + ctx.footerAdHtml + ctx.footerHtml + '</div>');
+        '<div class="tt-actions-row flex flex-wrap justify-center gap-2">' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
+        (profile.bio ? '<div class="prose-block profile-bio text-sm max-w-md">' + ctx.renderMarkdown(profile.bio) + '</div>' : '') +
+        meta() + interests + '<p class="mt-1">' + didChip + '</p></div>';
+    return wrap('<div class="tt-page">' + ctx.webringBars + banner('tt-banner') +
+        '<div class="tt-layout">' + header +
+        '<div class="tt-main">' + ctx.headerAdHtml + '<div data-region="main">' + mainHtml + '</div><div data-region="aside">' + asideHtml + '</div>' + ctx.footerAdHtml + '</div></div>' +
+        ctx.footerHtml + '</div>');
 };
       const allowedThemes = ["neo-webring","minimal-zine","cyber-terminal","cozy-scrapbook","facepace","tweetdeck","xtraspecial","instapick","tiktalk"];
       const activeTheme = allowedThemes.includes(profile.theme) && TEMPLATES[profile.theme] ? profile.theme : 'neo-webring';
@@ -798,39 +999,153 @@
       document.body.className = 'theme-' + activeTheme + ' shell-' + template.shell + (template.light ? ' tpl-light' : '') + ' min-h-screen antialiased pb-20';
       applyAppearance(profile.appearance);
 
-      function buildDeepLink(action, targetUrl, title, mediaUrl, category) {
+      function buildDeepLink(action, targetUrl, title, mediaUrl, category, authorUrlOverride, authorNameOverride) {
         const params = new URLSearchParams();
         params.set('action', action);
         params.set('targetUrl', String(targetUrl || ''));
         if (title) params.set('title', String(title));
-        params.set('authorUrl', String(profile.siteUrl || ''));
-        params.set('authorName', String(profile.displayName || ''));
+        params.set('authorUrl', String(authorUrlOverride || profile.siteUrl || ''));
+        params.set('authorName', String(authorNameOverride || profile.displayName || ''));
         if (mediaUrl) params.set('mediaUrl', String(mediaUrl));
         if (category) params.set('category', String(category));
         return esc('webring://interact?' + params.toString());
       }
 
+      const MAX_THREAD_DEPTH = 6;
+      const liveHubCommentsByRoot = new Map();
+      const hubThreadCounts = new Map();
+      const commentCfgObj = profile.commentConfig || {};
+      const hubThreadBaseUrl = (function() {
+        if (commentCfgObj.provider !== 'webring-hub' || !commentCfgObj.hubUrl) return '';
+        try {
+          const u = new URL(String(commentCfgObj.hubUrl));
+          if (u.protocol === 'https:' || (u.protocol === 'http:' && (u.hostname === 'localhost' || u.hostname === '127.0.0.1'))) {
+            return u.toString().replace(/\/+$/, '');
+          }
+        } catch {}
+        return '';
+      })();
+
       function getEndorsementsFor(canonicalUrl) {
         return (connections.endorsements || []).filter(e => e.targetCanonicalUrl === canonicalUrl);
       }
 
-      function getCommentsFor(canonicalUrl) {
-        const fromEndorsements = getEndorsementsFor(canonicalUrl).filter(e => e.type === 'comment');
+      function getCommentPool(rootCanonicalUrl) {
+        const fromEndorsements = (connections.endorsements || [])
+          .filter(e => e.type === 'comment')
+          .map(e => ({
+            targetCanonicalUrl: e.targetCanonicalUrl,
+            authorSiteUrl: e.authorSiteUrl,
+            authorName: e.authorName,
+            commentary: e.commentary || '',
+            sourceItemUrl: e.sourceItemUrl,
+            createdAt: e.createdAt || ''
+          }));
         const fromOwn = (items.items || [])
-          .filter(i => i.type === 'comment' && i.targetUrl === canonicalUrl)
+          .filter(i => i.type === 'comment' && i.targetUrl)
           .map(i => ({
+            targetCanonicalUrl: i.targetUrl,
             authorSiteUrl: profile.siteUrl,
             authorName: profile.displayName,
-            commentary: i.commentary,
+            commentary: i.commentary || '',
             sourceItemUrl: i.canonicalUrl,
-            createdAt: i.createdAt
+            createdAt: i.createdAt || ''
           }));
-        const seen = new Set();
-        return [...fromEndorsements, ...fromOwn].filter(c => {
-          if (seen.has(c.sourceItemUrl)) return false;
-          seen.add(c.sourceItemUrl);
-          return true;
-        });
+        const fromHub = liveHubCommentsByRoot.get(rootCanonicalUrl) || [];
+        const byUrl = new Map();
+        for (const c of [...fromEndorsements, ...fromOwn, ...fromHub]) {
+          if (!c || !c.sourceItemUrl) continue;
+          const prev = byUrl.get(c.sourceItemUrl);
+          if (!prev || (!prev.commentary && c.commentary)) byUrl.set(c.sourceItemUrl, c);
+        }
+        return Array.from(byUrl.values());
+      }
+
+      function getCommentTreeFor(canonicalUrl) {
+        if (!canonicalUrl) return { roots: [], total: 0, flat: [] };
+        const pool = getCommentPool(canonicalUrl);
+        const byParent = new Map();
+        for (const c of pool) {
+          const parent = c.targetCanonicalUrl;
+          if (!parent || parent === c.sourceItemUrl) continue;
+          if (!byParent.has(parent)) byParent.set(parent, []);
+          byParent.get(parent).push(c);
+        }
+        for (const list of byParent.values()) {
+          list.sort((a, b) => String(a.createdAt || '').localeCompare(String(b.createdAt || '')));
+        }
+        const visited = new Set([canonicalUrl]);
+        const flat = [];
+        function walk(parentUrl, depth) {
+          if (depth >= MAX_THREAD_DEPTH) return [];
+          const children = byParent.get(parentUrl) || [];
+          const out = [];
+          for (const c of children) {
+            if (visited.has(c.sourceItemUrl)) continue;
+            visited.add(c.sourceItemUrl);
+            flat.push(c);
+            out.push({ ...c, children: walk(c.sourceItemUrl, depth + 1) });
+          }
+          return out;
+        }
+        const roots = walk(canonicalUrl, 0);
+        return { roots, total: flat.length, flat };
+      }
+
+      function getCommentsFor(canonicalUrl) {
+        return getCommentTreeFor(canonicalUrl).flat;
+      }
+
+      function renderCommentTree(nodes, postTitle, depth, isTemplate) {
+        if (!nodes || !nodes.length) return '';
+        return nodes.map(c => {
+          const replyLink = buildDeepLink('comment', c.sourceItemUrl, postTitle, '', 'comment', c.authorSiteUrl, c.authorName);
+          const authorCls = isTemplate ? 'font-bold tpl-accent hover:underline' : 'accent-text font-bold text-indigo-300 hover:underline';
+          const cardCls = isTemplate ? 'wr-comment-card text-xs space-y-1' : 'wr-comment-card p-2.5 rounded-lg bg-black/20 border border-white/10 text-xs space-y-1';
+          const childHtml = c.children && c.children.length
+            ? '<div class="wr-thread-children">' + renderCommentTree(c.children, postTitle, depth + 1, isTemplate) + '</div>'
+            : '';
+          return '<div class="wr-comment-node">' +
+            '<div class="' + cardCls + '">' +
+              '<div class="flex items-center justify-between gap-2">' +
+                '<a href="' + safeUrl(c.authorSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="' + authorCls + '">' + esc(c.authorName || c.authorSiteUrl) + '</a>' +
+                '<span class="flex items-center gap-2 opacity-65">' +
+                  (c.createdAt ? '<span>' + relTimeTag(c.createdAt) + '</span>' : '') +
+                  '<a href="' + replyLink + '" class="hover:underline font-medium">↩ Reply</a>' +
+                '</span>' +
+              '</div>' +
+              '<div class="prose-block post-body opacity-90">' + renderMarkdown(c.commentary || '') + '</div>' +
+            '</div>' +
+            childHtml +
+          '</div>';
+        }).join('');
+      }
+
+      function renderThreadSectionInner(item, isTemplate) {
+        const tree = getCommentTreeFor(item.canonicalUrl);
+        const hubCount = hubThreadCounts.get(item.id) || 0;
+        const hasHubData = liveHubCommentsByRoot.has(item.canonicalUrl);
+        const showLoadBtn = hubThreadBaseUrl && hubCount > 0 && !hasHubData;
+        if (tree.total === 0 && !showLoadBtn) return '';
+        const hubLink = hubThreadBaseUrl && hasHubData
+          ? '<a href="' + safeUrl(hubThreadBaseUrl + '/social/') + '" target="_blank" rel="noopener noreferrer" class="text-[11px] opacity-70 hover:opacity-100 underline">View on Hub ↗</a>'
+          : '';
+        const loadBtn = showLoadBtn
+          ? '<button type="button" data-action="load-hub-thread" data-item-id="' + esc(item.id) + '" data-canonical="' + esc(item.canonicalUrl) + '" class="text-xs px-2.5 py-1 rounded bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30 font-medium">💬 Load ' + hubCount + ' live ' + (hubCount === 1 ? 'reply' : 'replies') + '</button>'
+          : '';
+        const header = tree.total > 0
+          ? '<div class="flex items-center justify-between gap-2"><p class="text-xs font-bold opacity-80">💬 Thread (' + tree.total + ')</p>' + hubLink + '</div>'
+          : '';
+        const body = tree.total > 0 ? renderCommentTree(tree.roots, item.title || '', 0, isTemplate) : '';
+        if (isTemplate) {
+          return '<div class="tpl-comments">' + header + body + loadBtn + '</div>';
+        }
+        return '<div class="mt-3 mb-3 pt-2.5 border-t border-white/10 space-y-2">' + header + body + loadBtn + '</div>';
+      }
+
+      function renderThreadSection(item, isTemplate) {
+        const inner = renderThreadSectionInner(item, isTemplate);
+        return '<div class="wr-thread-slot" data-thread-item="' + esc(item.id) + '" data-thread-canonical="' + esc(item.canonicalUrl) + '" data-thread-template="' + (isTemplate ? '1' : '0') + '">' + inner + '</div>';
       }
 
       window.toggleLiveCommentThread = function(containerId, canonicalUrl) {
@@ -1076,8 +1391,8 @@
       }
 
       function renderAlbumPost(album) {
-        const d = album.createdAt ? new Date(album.createdAt) : null;
-        const when = d && !isNaN(d.getTime()) ? ' · ' + esc(d.toLocaleDateString()) : '';
+        const whenHtml = relTimeTag(album.createdAt);
+        const when = whenHtml ? ' · ' + whenHtml : '';
         return '<div class="card-surface rounded-xl p-4 md:col-span-2 album-post">' +
           '<p class="text-xs opacity-70 mb-2">' + esc(profile.displayName) + ' posted an album' + when + '</p>' +
           albumPeek(album) +
@@ -1113,6 +1428,55 @@
         return ' • <span class="item-edited" title="Edited ' + esc(d.toLocaleString()) + '">edited</span>';
       }
 
+      // Events and asks/offers are posts with optional event / listing details
+      function eventWhen(ev) {
+        var s = new Date(ev.startsAt);
+        var e = ev.endsAt ? new Date(ev.endsAt) : null;
+        if (isNaN(s.getTime())) return '';
+        if (ev.allDay) {
+          var o = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' };
+          return s.toLocaleDateString(undefined, o) + (e && String(ev.endsAt).slice(0, 10) !== String(ev.startsAt).slice(0, 10) ? ' – ' + e.toLocaleDateString(undefined, o) : ' (all day)');
+        }
+        var t = s.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+        if (!e || isNaN(e.getTime())) return t;
+        return t + ' – ' + (e.toDateString() === s.toDateString()
+          ? e.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+          : e.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }));
+      }
+      function eventBlock(item) {
+        var ev = item.type === 'post' && item.event && typeof item.event === 'object' ? item.event : null;
+        if (!ev || !ev.startsAt) return '';
+        return '<div class="item-event text-sm rounded-lg px-3 py-2 mb-3 bg-cyan-500/10 border border-cyan-500/30">' +
+          '<p>📅 ' + esc(eventWhen(ev)) + '</p>' +
+          (ev.location ? '<p>📍 ' + esc(ev.location) + '</p>' : '') +
+          (ev.url ? '<p>🔗 <a href="' + safeUrl(ev.url) + '" target="_blank" rel="noopener noreferrer" class="underline">Event link</a></p>' : '') +
+          '</div>';
+      }
+      function vouchBlock(item) {
+        var v = item.type === 'post' && item.vouch && typeof item.vouch === 'object' ? item.vouch : null;
+        if (!v || !v.subjectDid || !v.subjectSiteUrl) return '';
+        var name = v.subjectName || '';
+        if (!name && Array.isArray(connections && connections.friends)) {
+          var f = connections.friends.find(function (c) { return c.did === v.subjectDid || String(c.siteUrl || '').replace(/[/]+$/, '') === String(v.subjectSiteUrl).replace(/[/]+$/, ''); });
+          if (f && f.displayName) name = f.displayName;
+        }
+        if (!name) {
+          try { name = new URL(v.subjectSiteUrl).hostname; } catch (e) { name = v.subjectDid; }
+        }
+        var detail = v.kind === 'skill' ? 'skill: ' + (v.skill || '') : v.kind === 'worked-with' ? 'worked with' : 'met';
+        return '<div class="item-vouch text-sm rounded-lg px-3 py-2 mb-3 bg-teal-500/10 border border-teal-500/30">' +
+          '<p>🤝 Vouches for <a href="' + safeUrl(v.subjectSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">' + esc(name) + '</a>: ' + esc(detail) + '</p>' +
+          '</div>';
+      }
+      function postLabel(item) {
+        if (item.type === 'post' && item.event) return '📅 Event';
+        if (item.type === 'post' && item.listing) {
+          return (item.listing.kind === 'ask' ? '🙋 Ask' : '🎁 Offer') + (item.listing.status === 'closed' ? ' · closed' : '');
+        }
+        if (item.type === 'post' && item.vouch) return '🤝 Vouch';
+        return item.type === 'post' ? '📝 Wall Post' : String(item.type);
+      }
+
       function renderItem(item) {
         const badgeColor = item.type === 'post'
           ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
@@ -1124,26 +1488,26 @@
           ? 'bg-purple-500/20 text-purple-300'
           : 'bg-sky-500/20 text-sky-300';
         const endorsements = getEndorsementsFor(item.canonicalUrl).filter(e => e.type !== 'comment');
-        const comments = getCommentsFor(item.canonicalUrl);
         const isSelfPost = item.type === 'post' && (!item.targetUrl || item.targetUrl === item.canonicalUrl);
+        const postHref = item.type === 'post' && item.pageUrl ? item.pageUrl : '';
         const liveContainerId = 'live-comments-' + esc(item.id);
-        const hasLiveProvider = profile.commentConfig && profile.commentConfig.provider && profile.commentConfig.provider !== 'none';
+        const hasLiveProvider = Boolean(profile.commentConfig && (profile.commentConfig.provider === 'giscus' || profile.commentConfig.provider === 'utterances') && profile.commentConfig.giscusRepo);
 
         return `
           <div class="card-surface rounded-xl p-4 flex flex-col justify-between ${item.type === 'post' ? 'md:col-span-2' : ''}">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
-                <span class="text-xs uppercase tracking-wider font-bold px-2.5 py-0.5 rounded-full ${badgeColor}">${item.type === 'post' ? '📝 Wall Post' : esc(item.type)}</span>
-                <span class="text-xs opacity-60">${esc(item.category)} ${item.rating && item.type !== 'post' && item.type !== 'comment' ? '• ' + '★'.repeat(Math.min(5, Math.max(1, Number(item.rating) || 5))) : ''}${editedNote(item)}</span>
+                <span class="text-xs uppercase tracking-wider font-bold px-2.5 py-0.5 rounded-full ${badgeColor}">${esc(postLabel(item))}</span>
+                <span class="text-xs opacity-60">${relTimeTag(item.createdAt)}${item.createdAt && item.category ? ' · ' : ''}${esc(item.category)} ${item.rating && item.type !== 'post' && item.type !== 'comment' ? '• ' + '★'.repeat(Math.min(5, Math.max(1, Number(item.rating) || 5))) : ''}${editedNote(item)}</span>
               </div>
-              ${item.mediaUrl ? `<img src="${safeUrl(item.mediaUrl)}" class="w-full ${item.type === 'post' ? 'max-h-80' : 'h-40'} object-cover rounded-lg mb-3" />` : ''}
+              ${item.mediaUrl ? `<img src="${safeUrl(item.mediaUrl)}" alt="${esc(item.title)}" class="w-full ${item.type === 'post' ? 'max-h-80' : 'h-40'} object-cover rounded-lg mb-3" />` : ''}
               ${titleIsOpeningHeading(item) ? '' : `<h4 class="font-bold text-base mb-1">
-                ${isSelfPost ? `<span>${esc(item.title)}</span>` : `<a href="${safeUrl(item.targetUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${esc(item.title)} ↗</a>`}
+                ${isSelfPost ? (postHref ? `<a href="${safeUrl(postHref)}" data-post-link="${esc(item.id)}" class="hover:underline">${esc(item.title)}</a>` : `<span>${esc(item.title)}</span>`) : `<a href="${safeUrl(item.targetUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${esc(item.title)} ↗</a>`}
               </h4>`}
               ${item.targetAuthorName ? `<p class="text-xs opacity-70 mb-2">${item.type === 'comment' ? 'Replying to' : 'Source'}: <a href="${safeUrl(item.targetAuthorUrl || item.targetUrl)}" target="_blank" rel="noopener noreferrer" class="underline">${esc(item.targetAuthorName)}</a></p>` : ''}
-              ${item.type === 'post'
-                ? (item.commentary ? `<div class="prose-block post-body text-sm opacity-90 mb-3">${renderMarkdown(item.commentary)}</div>` : '')
-                : `<p class="text-sm opacity-90 mb-3 whitespace-pre-line">${esc(item.commentary || '')}</p>`}
+              ${eventBlock(item)}
+              ${vouchBlock(item)}
+              ${item.commentary ? `<div class="prose-block post-body text-sm opacity-90 mb-3">${renderMarkdown(item.commentary)}</div>` : ''}
               <div class="flex flex-wrap gap-1.5 mb-3">
                 ${(item.tags || []).map(t => `<span class="text-xs px-2 py-0.5 rounded bg-white/5 opacity-75">#${esc(t)}</span>`).join('')}
               </div>
@@ -1152,23 +1516,12 @@
                   ↻ Endorsed by ${endorsements.map(e => esc(e.authorName)).join(', ')}
                 </div>
               ` : ''}
-              ${comments.length > 0 ? `
-                <div class="mt-3 mb-3 pt-2.5 border-t border-white/10 space-y-2">
-                  <p class="text-xs font-bold opacity-80">💬 Comments (${comments.length})</p>
-                  ${comments.map(c => `
-                    <div class="p-2.5 rounded-lg bg-black/20 border border-white/10 text-xs space-y-1">
-                      <div class="flex items-center justify-between">
-                        <a href="${safeUrl(c.authorSiteUrl)}" target="_blank" rel="noopener noreferrer" class="accent-text font-bold text-indigo-300 hover:underline">${esc(c.authorName)}</a>
-                      </div>
-                      <p class="opacity-90 whitespace-pre-line">${esc(c.commentary || '')}</p>
-                    </div>
-                  `).join('')}
-                </div>
-              ` : ''}
+              ${renderThreadSection(item, false)}
               <div id="${liveContainerId}" class="hidden mt-3 mb-3 p-3 rounded-xl bg-black/30 border border-indigo-500/30"></div>
             </div>
             <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs">
               <span class="flex items-center gap-3">
+                ${postHref ? `<a href="${safeUrl(postHref)}" data-post-link="${esc(item.id)}" class="opacity-70 hover:opacity-100 font-medium">Permalink</a>` : ''}
                 <a href="${safeUrl(item.canonicalUrl)}" class="opacity-60 hover:opacity-100">Schema URI</a>
                 <button type="button" data-open-post="${esc(item.id)}" class="opacity-70 hover:opacity-100 font-medium" aria-label="Open post">⤢ Open</button>
               </span>
@@ -1282,8 +1635,25 @@
         const action = button.getAttribute('data-action');
         if (action === 'live-thread') {
           window.toggleLiveCommentThread(button.getAttribute('data-container'), button.getAttribute('data-canonical'));
+        } else if (action === 'load-hub-thread') {
+          loadHubThreadForItem(button.getAttribute('data-item-id'), button.getAttribute('data-canonical'), button);
         } else if (action === 'guestbook') {
           window.openGuestbook();
+        } else if (action === 'copy-share-link') {
+          const url = button.getAttribute('data-url') || window.location.href;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(url).then(function() {
+              const prev = button.textContent;
+              button.textContent = '✓ Copied';
+              setTimeout(function() { button.textContent = prev; }, 1800);
+            }).catch(function() {});
+          }
+        } else if (action === 'native-share') {
+          const url = button.getAttribute('data-url') || window.location.href;
+          const title = button.getAttribute('data-title') || document.title;
+          if (navigator.share) {
+            navigator.share({ title: title, url: url }).catch(function() {});
+          }
         }
       });
 
@@ -1306,7 +1676,7 @@
             '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' + (list.map(i => i.type === 'album' ? renderAlbumPost(i.album) : renderItem(i)).join('') || emptyNote('Nothing shared here yet.')) + '</div>');
         },
         friends: (b) => allFriends.length
-          ? section(b, '🤝 Friend Ring & Connections (' + allFriends.length + ')',
+          ? section(b, '🤝 Friends & Connections (' + allFriends.length + ')',
               '<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">' + allFriends.map(renderFriend).join('') + '</div>')
           : '',
         text: (b) => {
@@ -1408,33 +1778,164 @@
           footerHtml;
       }
 
+      if (typeof window !== 'undefined' && typeof setInterval === 'function') {
+        setInterval(function () {
+          document.querySelectorAll('time.rel-time[data-iso]').forEach(function (el) {
+            const iso = el.getAttribute('data-iso') || '';
+            const rel = formatRelativeTime(iso);
+            if (rel && el.textContent !== rel) el.textContent = rel;
+          });
+        }, 60000);
+      }
+
+      // A post's own shareable page: full article, social share bar, and subtle Webring Studio footer
+      function renderPostPage(item) {
+        const back = '<a href="./" class="text-sm underline opacity-80 hover:opacity-100">← Back to ' + esc(profile.displayName) + '\'s page</a>';
+        if (!item) return '<div class="mb-8">' + back + '</div>' + emptyNote('This post is no longer available.');
+        const baseSite = String(profile.siteUrl || '').replace(/\/+$/, '');
+        const shareUrl = item.pageUrl && baseSite ? (baseSite + '/' + item.pageUrl.replace(/^\/+/, '')) : window.location.href;
+        const shareText = item.title + ' — ' + profile.displayName;
+        const encUrl = encodeURIComponent(shareUrl);
+        const encText = encodeURIComponent(shareText);
+        const encCombined = encodeURIComponent(shareText + ' ' + shareUrl);
+        const endorsements = getEndorsementsFor(item.canonicalUrl).filter(e => e.type !== 'comment');
+        const liveContainerId = 'live-comments-' + esc(item.id);
+        const hasLiveProvider = Boolean(profile.commentConfig && (profile.commentConfig.provider === 'giscus' || profile.commentConfig.provider === 'utterances') && profile.commentConfig.giscusRepo);
+        const rawHandle = String(profile.handle || '').trim();
+        const handleStr = rawHandle ? (rawHandle.startsWith('@') ? rawHandle : '@' + rawHandle) : '';
+        const nativeShareBtn = (typeof navigator !== 'undefined' && typeof navigator.share === 'function')
+          ? '<button type="button" data-action="native-share" data-url="' + esc(shareUrl) + '" data-title="' + esc(shareText) + '" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium">Share…</button>'
+          : '';
+        const shareBar =
+          '<div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">' +
+            '<div class="flex flex-wrap items-center gap-2">' +
+              '<span class="opacity-70 font-semibold">Share:</span>' +
+              '<button type="button" data-action="copy-share-link" data-url="' + esc(shareUrl) + '" class="px-2.5 py-1 rounded-lg bg-indigo-500/20 text-indigo-200 hover:bg-indigo-500/30 font-medium">Copy link</button>' +
+              nativeShareBtn +
+              '<a href="https://bsky.app/intent/compose?text=' + encCombined + '" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15">Bluesky</a>' +
+              '<a href="https://mastodonshare.com/?text=' + encText + '&url=' + encUrl + '" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15">Mastodon</a>' +
+              '<a href="https://x.com/intent/post?text=' + encText + '&url=' + encUrl + '" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15">X</a>' +
+              '<a href="https://www.facebook.com/sharer/sharer.php?u=' + encUrl + '" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15">Facebook</a>' +
+              '<a href="https://www.linkedin.com/sharing/share-offsite/?url=' + encUrl + '" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15">LinkedIn</a>' +
+            '</div>' +
+            '<div class="flex flex-wrap gap-2">' +
+              '<a href="' + buildDeepLink('like', item.canonicalUrl, item.title, item.mediaUrl, item.category) + '" class="px-2.5 py-1 rounded bg-pink-500/20 text-pink-300 hover:bg-pink-500/30 font-medium">♥ Like</a>' +
+              '<a href="' + buildDeepLink('comment', item.canonicalUrl, item.title, item.mediaUrl, 'comment') + '" class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30 font-medium">💬 Comment</a>' +
+              '<a href="' + buildDeepLink('share', item.canonicalUrl, item.title, item.mediaUrl, item.category) + '" class="accent-soft px-2.5 py-1 rounded bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30 font-medium">↻ Re-Share</a>' +
+              (hasLiveProvider ? '<button type="button" data-container="' + liveContainerId + '" data-canonical="' + esc(item.canonicalUrl) + '" data-action="live-thread" class="px-2.5 py-1 rounded bg-purple-500/20 text-purple-300 hover:bg-purple-500/30 font-medium">💬 Live Thread</button>' : '') +
+            '</div>' +
+          '</div>';
+        const ctaFooter =
+          '<footer class="mt-8 pt-4 border-t border-white/10 text-center text-xs opacity-75">' +
+            'Shared from <a href="./" class="underline hover:opacity-100">' + esc(profile.displayName) + '\'s Webring</a>: ' +
+            '<a href="https://studio.lines2code.com" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:opacity-100">Get Webring Studio</a>' +
+          '</footer>';
+        return '<div class="max-w-3xl mx-auto">' +
+          '<nav aria-label="Breadcrumb" class="mb-5 flex items-center justify-between gap-4">' +
+            back +
+            '<a href="' + buildDeepLink('friend', profile.siteUrl, profile.displayName, profile.avatarUrl) + '" class="accent-solid px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs">+ Add to Friend Ring</a>' +
+          '</nav>' +
+          '<article class="card-surface rounded-2xl p-6 sm:p-8 shadow-xl">' +
+            '<header class="flex items-center gap-3 pb-4 mb-5 border-b border-white/10">' +
+              (profile.avatarUrl ? '<a href="./"><img src="' + safeUrl(profile.avatarUrl) + '" alt="' + esc(profile.displayName) + '" class="profile-avatar w-11 h-11 rounded-xl object-cover border border-white/20 shrink-0" /></a>' : '') +
+              '<div class="min-w-0">' +
+                '<div class="flex flex-wrap items-center gap-2">' +
+                  '<a href="./" class="font-bold text-sm hover:underline">' + esc(profile.displayName) + '</a>' +
+                  (handleStr ? '<span class="text-xs opacity-70">' + esc(handleStr) + '</span>' : '') +
+                '</div>' +
+                '<div class="text-xs opacity-65">' + relTimeTag(item.createdAt) + (item.category ? ' · ' + esc(item.category) : '') + editedNote(item) + '</div>' +
+              '</div>' +
+            '</header>' +
+            '<h1 class="text-2xl sm:text-3xl font-extrabold mb-4">' + esc(item.title) + '</h1>' +
+            (item.mediaUrl ? '<figure class="mb-5"><img src="' + safeUrl(item.mediaUrl) + '" alt="' + esc(item.title) + '" class="w-full max-h-[32rem] object-cover rounded-xl" /></figure>' : '') +
+            eventBlock(item) +
+            vouchBlock(item) +
+            (item.commentary ? '<div class="prose-block post-body text-base leading-relaxed opacity-95 mb-5">' + renderMarkdown(item.commentary) + '</div>' : '') +
+            ((item.tags || []).length ? '<div class="flex flex-wrap gap-1.5 mb-4">' + (item.tags || []).map(t => '<span class="text-xs px-2.5 py-0.5 rounded bg-white/5 opacity-80">#' + esc(t) + '</span>').join('') + '</div>' : '') +
+            (endorsements.length > 0 ? '<div class="text-xs opacity-85 bg-emerald-500/10 border border-emerald-500/20 rounded px-3 py-2 mb-4">↻ Endorsed by ' + endorsements.map(e => esc(e.authorName)).join(', ') + '</div>' : '') +
+            renderThreadSection(item, true) +
+            '<div id="' + liveContainerId + '" class="hidden mt-3 mb-3 p-3 rounded-xl bg-black/30 border border-indigo-500/30"></div>' +
+            shareBar +
+          '</article>' +
+          ctaFooter +
+        '</div>';
+      }
+
       if (window.__WEBRING_ALBUM_ID__) {
         root.innerHTML = renderAlbumPage(allAlbums.find(a => a.id === window.__WEBRING_ALBUM_ID__));
+      } else if (window.__WEBRING_POST_ID__) {
+        root.innerHTML = renderPostPage(allItems.find(i => i.id === window.__WEBRING_POST_ID__));
       } else if (template.shell !== 'stack') {
         root.innerHTML = renderTemplatePage({
           shell: template.shell, profile, albums: allAlbums, items: allItems, friends: allFriends,
           endorsementCount: (connections.endorsements || []).length, layout: visibleBlocks,
-          blockRenderers, section, emptyNote, albumHref, albumCover, albumShownExpanded, albumPhotoTotal, albumPhotosLabel, albumPeek, renderAlbumPost, timelineEntries, esc, safeUrl, buildDeepLink, getEndorsementsFor, getCommentsFor, renderMarkdown, markdownToPlainText,
-          hasLiveProvider: Boolean(commentCfg.provider && commentCfg.provider !== 'none'),
+          blockRenderers, section, emptyNote, albumHref, albumCover, albumShownExpanded, albumPhotoTotal, albumPhotosLabel, albumPeek, renderAlbumPost, timelineEntries, esc, safeUrl, buildDeepLink, getEndorsementsFor, getCommentsFor, getCommentTreeFor, renderThreadSection, renderMarkdown, markdownToPlainText, relTimeTag,
+          hasLiveProvider: Boolean((commentCfg.provider === 'giscus' || commentCfg.provider === 'utterances') && commentCfg.giscusRepo),
           webringBars, headerAdHtml, inFeedAdHtml, footerAdHtml, footerHtml, olderPostsHtml, archiveView, webringLogoUrl
         });
-      } else root.innerHTML = `
+      } else {
+        const stackHasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
+        const stackRawHandle = String(profile.handle || '').trim();
+        const stackHandle = stackRawHandle ? (stackRawHandle.startsWith('@') ? stackRawHandle : '@' + stackRawHandle) : '';
+        const stackHasMeta = Boolean(profile.location || profile.atprotoHandle || (profile.customLinks && profile.customLinks.length));
+        const stackHasBody = Boolean(profile.bio || (profile.interests && profile.interests.length) || stackHasMeta);
+        const rawStructure = profile.appearance && profile.appearance.pageStructure;
+        const activeStructure = ALLOWED_STRUCTURES.includes(rawStructure) ? rawStructure : 'single';
+        let stackContentHtml = blocksHtml + olderPostsHtml;
+        if (activeStructure !== 'single') {
+          const mainRendered = visibleBlocks
+            .filter(b => b.region !== 'aside')
+            .map(b => blockRenderers[b.type](b))
+            .filter(Boolean);
+          const asideRendered = visibleBlocks
+            .filter(b => b.region === 'aside')
+            .map(b => blockRenderers[b.type](b))
+            .filter(Boolean);
+          const withAd = (parts) => parts.length ? parts[0] + inFeedAdHtml + parts.slice(1).join('') : '';
+          let mainHtml = mainRendered.length ? withAd(mainRendered) : '';
+          let asideHtml = asideRendered.length ? (!mainRendered.length ? withAd(asideRendered) : asideRendered.join('')) : '';
+          if (olderPostsHtml) {
+            if (mainHtml || !asideHtml) mainHtml += olderPostsHtml;
+            else asideHtml += olderPostsHtml;
+          }
+          if (mainHtml && asideHtml) {
+            stackContentHtml =
+              '<div class="page-columns page-columns-' + activeStructure + '" data-structure="' + activeStructure + '">' +
+                '<main class="page-col-main" data-region="main">' + mainHtml + '</main>' +
+                '<aside class="page-col-aside" data-region="aside">' + asideHtml + '</aside>' +
+              '</div>';
+          } else if (mainHtml) {
+            stackContentHtml =
+              '<div class="page-columns" data-structure="' + activeStructure + '">' +
+                '<main class="page-col-main" data-region="main">' + mainHtml + '</main>' +
+              '</div>';
+          } else if (asideHtml) {
+            stackContentHtml =
+              '<div class="page-columns" data-structure="' + activeStructure + '">' +
+                '<aside class="page-col-aside" data-region="aside">' + asideHtml + '</aside>' +
+              '</div>';
+          } else {
+            stackContentHtml = inFeedAdHtml;
+          }
+        }
+        root.innerHTML = `
         ${webringBars}
         <div class="card-surface rounded-2xl overflow-hidden mb-8 shadow-xl">
-          ${profile.bannerUrl ? `<div class="profile-banner h-48 sm:h-60 w-full overflow-hidden bg-slate-800"><img src="${safeUrl(profile.bannerUrl)}" class="w-full h-full object-cover" /></div>` : ''}
-          <div class="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-6 ${profile.bannerUrl ? '-mt-16' : ''}">
-            <div class="flex flex-col sm:flex-row sm:items-end gap-5">
-              ${profile.avatarUrl ? `<img src="${safeUrl(profile.avatarUrl)}" class="profile-avatar w-28 h-28 rounded-2xl object-cover border-4 border-slate-900 shadow-lg bg-slate-800" />` : ''}
-              <div>
+          ${profile.bannerUrl ? `<div class="profile-banner h-44 sm:h-60 w-full overflow-hidden bg-slate-800"><img src="${safeUrl(profile.bannerUrl)}" class="w-full h-full object-cover" /></div>` : ''}
+          <div class="p-5 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-5 ${stackHasBannerAndAvatar ? '-mt-14 sm:-mt-16' : ''}">
+            <div class="flex flex-col sm:flex-row sm:items-end gap-4 sm:gap-5 min-w-0">
+              ${profile.avatarUrl ? `<img src="${safeUrl(profile.avatarUrl)}" class="profile-avatar w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover border-4 border-slate-900 shadow-lg bg-slate-800 shrink-0" />` : ''}
+              <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-2">
                   ${webringLogoUrl ? `<img class="wr-site-logo" src="${esc(webringLogoUrl)}" alt="Webring" title="Webring Social Media Site" />` : ''}
                   <h1 class="text-2xl sm:text-3xl font-extrabold">${esc(profile.displayName)}</h1>
-                  <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono" title="Verified Ed25519 DID Identity">${esc(profile.did)}</span>
+                  ${stackHandle ? `<span class="text-sm opacity-70">${esc(stackHandle)}</span>` : ''}
+                  <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono break-all" title="Verified Ed25519 DID Identity">${esc(profile.did)}</span>
                 </div>
-                <p class="text-sm opacity-80 mt-1">${esc(profile.tagline || '')}</p>
+                ${profile.tagline ? `<p class="text-sm opacity-80 mt-1">${esc(profile.tagline)}</p>` : ''}
               </div>
             </div>
-            <div class="flex flex-wrap gap-2">
+            <div class="flex flex-wrap gap-2 shrink-0">
               <a href="${buildDeepLink('friend', profile.siteUrl, profile.displayName, profile.avatarUrl)}" class="accent-solid px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow">
                 + Add to Friend Ring
               </a>
@@ -1443,27 +1944,26 @@
               </a>
             </div>
           </div>
-          <div class="px-6 sm:px-8 pb-6">
-            <p class="text-base leading-relaxed max-w-3xl mb-4">${esc(profile.bio || '')}</p>
-            <div class="flex flex-wrap gap-2 mb-4">
-              ${(profile.interests || []).map(tag => `<span class="text-xs px-3 py-1 rounded-full bg-white/10 font-medium">#${esc(tag)}</span>`).join('')}
-            </div>
-            <div class="flex flex-wrap gap-4 text-xs opacity-80 pt-3 border-t border-white/10">
+          ${stackHasBody ? `<div class="px-5 sm:px-8 pb-6">
+            ${profile.bio ? `<div class="prose-block profile-bio text-base leading-relaxed max-w-3xl mb-4">${renderMarkdown(profile.bio)}</div>` : ''}
+            ${profile.now && profile.now.text ? `<p class="text-sm rounded-lg px-3 py-1.5 mb-4 inline-block bg-indigo-500/10 border border-indigo-500/30"><strong>Now:</strong> ${esc(profile.now.text)}</p>` : ''}
+            ${(profile.interests || []).length ? `<div class="flex flex-wrap gap-2 mb-4">${(profile.interests || []).map(tag => `<span class="text-xs px-3 py-1 rounded-full bg-white/10 font-medium">#${esc(tag)}</span>`).join('')}</div>` : ''}
+            ${stackHasMeta ? `<div class="flex flex-wrap gap-4 text-xs opacity-80 pt-3 border-t border-white/10">
               ${profile.location ? `<span>📍 ${esc(profile.location)}</span>` : ''}
               ${profile.atprotoHandle ? `<span>🦋 ATProto: @${esc(profile.atprotoHandle)}</span>` : ''}
               ${(profile.customLinks || []).map(l => `<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-100">🔗 ${esc(l.label)}</a>`).join('')}
-            </div>
-          </div>
+            </div>` : ''}
+          </div>` : ''}
         </div>
 
         ${headerAdHtml}
 
-        ${blocksHtml}
-        ${olderPostsHtml}
+        ${stackContentHtml}
 
         ${footerAdHtml}
         ${footerHtml}
       `;
+      }
 
       // Interactive extras: lightbox, post view, sortable tables (pageEnhancements.ts)
       const installPageEnhancements = function installPageEnhancements(ctx) {
@@ -1601,7 +2101,14 @@
             return false;
         current = null;
         dialog.setAttribute('aria-label', 'Post: ' + (item.title || ''));
-        dialog.innerHTML = '<div class="wr-post">' + bar(esc(ctx.profile.displayName)) + ctx.renderItem(item) + '</div>';
+        const baseSite = String(ctx.profile.siteUrl || '').replace(/\/+$/, '');
+        const postHref = item.type === 'post' && item.pageUrl ? String(item.pageUrl) : '';
+        const shareUrl = postHref && baseSite ? baseSite + '/' + postHref.replace(/^\/+/, '') : '';
+        const extra = postHref
+            ? (shareUrl ? '<button type="button" data-action="copy-share-link" data-url="' + esc(shareUrl) + '">Copy link</button>' : '') +
+                '<a href="' + safeUrl(postHref) + '" class="wr-bar-link">Full page ↗</a>'
+            : '';
+        dialog.innerHTML = '<div class="wr-post">' + bar(esc(ctx.profile.displayName), extra) + ctx.renderItem(item) + '</div>';
         setHash('post-' + encodeURIComponent(item.id));
         show();
         return true;
@@ -1838,6 +2345,83 @@
         } catch (err) {
           console.warn('Interactive extras unavailable:', err);
         }
+      }
+
+      // Live Hub thread hydration (optional, when commentConfig.provider === 'webring-hub')
+      function flattenHubThreadChildren(parentNode, out) {
+        if (!parentNode || !Array.isArray(parentNode.children)) return;
+        const parentCanonical = String(parentNode.canonicalUrl || '');
+        for (const child of parentNode.children) {
+          if (!child || !child.canonicalUrl) continue;
+          const isHidden = Boolean(child.hidden);
+          const hasChildren = Array.isArray(child.children) && child.children.length > 0;
+          if (isHidden && !hasChildren) continue;
+          out.push({
+            targetCanonicalUrl: String(child.targetUrl || parentCanonical),
+            authorSiteUrl: String(child.siteUrl || ''),
+            authorName: String(child.displayName || child.handle || child.did || 'Member'),
+            commentary: isHidden ? '_[removed by moderator]_' : String(child.commentary || child.title || ''),
+            sourceItemUrl: String(child.canonicalUrl),
+            createdAt: String(child.createdAt || child.publishedAt || '')
+          });
+          flattenHubThreadChildren(child, out);
+        }
+      }
+
+      function refreshThreadSlots(itemId, canonicalUrl) {
+        const item = allItems.find(i => i && (i.id === itemId || i.canonicalUrl === canonicalUrl));
+        if (!item) return;
+        const slots = root.querySelectorAll('.wr-thread-slot');
+        for (const slot of slots) {
+          if (slot.getAttribute('data-thread-item') === item.id || slot.getAttribute('data-thread-canonical') === item.canonicalUrl) {
+            const isTpl = slot.getAttribute('data-thread-template') === '1';
+            slot.innerHTML = renderThreadSectionInner(item, isTpl);
+          }
+        }
+      }
+
+      async function loadHubThreadForItem(itemId, canonicalUrl, triggerBtn) {
+        if (!hubThreadBaseUrl || !profile.did || !itemId) return;
+        if (triggerBtn) triggerBtn.disabled = true;
+        try {
+          const url = hubThreadBaseUrl + '/api/ext/social/v1/thread?did=' + encodeURIComponent(profile.did) + '&id=' + encodeURIComponent(itemId);
+          const res = await fetch(url, { credentials: 'omit', referrerPolicy: 'no-referrer' });
+          if (!res.ok) return;
+          const data = await res.json();
+          const flattened = [];
+          if (data && data.root) flattenHubThreadChildren(data.root, flattened);
+          liveHubCommentsByRoot.set(canonicalUrl, flattened);
+          refreshThreadSlots(itemId, canonicalUrl);
+        } catch {
+          if (triggerBtn) triggerBtn.disabled = false;
+        }
+      }
+
+      const isPreviewPage = false;
+      if (!isPreviewPage && !window.__WEBRING_ALBUM_ID__ && hubThreadBaseUrl && profile.did) {
+        (async function hydrateHubThreads() {
+          try {
+            const res = await fetch(hubThreadBaseUrl + '/api/ext/social/v1/thread-counts?did=' + encodeURIComponent(profile.did), {
+              credentials: 'omit',
+              referrerPolicy: 'no-referrer'
+            });
+            if (!res.ok) return;
+            const data = await res.json();
+            const counts = (data && data.counts && typeof data.counts === 'object') ? data.counts : {};
+            const toHydrate = [];
+            for (const item of allItems) {
+              const n = Number(counts[item.id] || 0);
+              if (n > 0) {
+                hubThreadCounts.set(item.id, n);
+                toHydrate.push(item);
+              }
+            }
+            // Auto-hydrate up to the first 10 posts with Hub replies; show click-to-load for any additional posts
+            const autoItems = toHydrate.slice(0, 10);
+            for (const extra of toHydrate.slice(10)) refreshThreadSlots(extra.id, extra.canonicalUrl);
+            await Promise.all(autoItems.map(item => loadHubThreadForItem(item.id, item.canonicalUrl, null)));
+          } catch {}
+        })();
       }
 
       // Loading an archive month appends its posts in the page's layout

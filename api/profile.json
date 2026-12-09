@@ -48,14 +48,6 @@
       }
     },
     {
-      "id": "default-albums",
-      "visible": true,
-      "type": "albums",
-      "options": {
-        "style": "grid"
-      }
-    },
-    {
       "id": "default-items",
       "visible": true,
       "type": "items",
@@ -67,6 +59,14 @@
           "recommendation",
           "comment"
         ]
+      }
+    },
+    {
+      "id": "default-albums",
+      "visible": true,
+      "type": "albums",
+      "options": {
+        "style": "grid"
       }
     },
     {
@@ -83,11 +83,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-11-20T16:59:52.877Z",
+  "updatedAt": "2026-12-09T01:28:54.867Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-20T16:59:52.877Z",
+    "created": "2026-12-09T01:28:54.867Z",
     "verificationMethod": "did:web:linesc.github.io:cwl-webring#key-1",
-    "signatureValue": "PETnYH2YEHD6sj5jH04hoREEvjJr4xE1BmTgeTLI3lEm7mX3e1x-2OOQlZbtnHkodWucgDSBvLEIfYfpMMglAw"
+    "signatureValue": "ucuByHkzQElWoMF6onQ7i_xfTIENSeFiojodJWSWD__xsf1hpvT0e__Ea32VaMJSs9aRWy6-onZdbm3nnFkbBQ"
   }
 }

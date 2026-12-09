@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://linesc.github.io/cwl-webring",
   "did": "did:web:linesc.github.io:cwl-webring",
-  "updatedAt": "2026-11-24T16:29:41.758Z",
+  "updatedAt": "2026-12-09T01:28:54.867Z",
   "endpoints": {
     "did": "/.well-known/did.json",
     "profile": "/api/profile.json",
@@ -13,7 +13,7 @@
   "stats": {
     "albumCount": 3,
     "photoCount": 31,
-    "itemCount": 1,
+    "itemCount": 0,
     "friendCount": 1,
     "webringCount": 1
   },
@@ -22,22 +22,22 @@
       "sha256": "e2171f054087728b5892c5475cd5fd9ba917d808911d0ecaef55fc5443ce43ca"
     },
     "profile": {
-      "sha256": "072f2e2a291bb0a136b7ba99f9e721679a1f8d3edd571eb3e2000d61d27ae34e"
+      "sha256": "8ec5fae6e95c06592b533b8d79858ff98d193de02fb6b254e2ebcea20f333862"
     },
     "albums": {
       "sha256": "d690a90df8eeecc8cf9f96c8552371af572d5b1bed4c2b22967a5ba6543b31ca"
     },
     "items": {
-      "sha256": "fccbf748f398f8ad46ba0ef376fe15461f318b0cfd038c788a1390027357a738"
+      "sha256": "762783c1c51540790dc410f8f1635e65b748ef28150a728336998c400fbd6519"
     },
     "connections": {
-      "sha256": "a26af2b8c35c5f47466cafd5067347158d767c59f878d1e3472bda32eb43d1be"
+      "sha256": "cd4a1d94e31c374d1b0a096004febff59352ab6d6ff09d954c2abf456a64b1e3"
     }
   },
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-11-24T16:29:41.758Z",
+    "created": "2026-12-09T01:28:54.867Z",
     "verificationMethod": "did:web:linesc.github.io:cwl-webring#key-1",
-    "signatureValue": "9s1ccSTGadvKl19e_3YqYygN8enZBeKP6cKL-5iKDbVDIrYD3KNmF0omjiAg9_m9N4STmTJW_Kt3pEjzv_W8CA"
+    "signatureValue": "9QoZryHYurZI-c5RkjRuKAmmUHTef44VBbY8wDY-ffK7VKA-QEvB39GSOp3Xe9qheb1WKCykb3mQ7Sit19HQCg"
   }
 }
