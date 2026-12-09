@@ -44,7 +44,7 @@
       "visible": true,
       "type": "text",
       "options": {
-        "markdown": "Corey is a Halifax‑based technologist with four decades of hands‑on computing experience, and has been tinkering with computers since the days when programs loaded from cassette tapes and every pixel felt like magic. \n\nThat early curiosity carried him through the C64, MS‑DOS, Windows, the rise of the web, and into a career spent building and improving digital experiences. His path blends technical depth with a socio-technical perspective, shaped by studies in **Sociology & Anthropology**, and science, technology & society at Mount Allison University.\n\nAfter completing an honors diploma in **Applied Information Technology**, Corey moved into teaching and then into front‑end development, contributing to early e‑learning platforms at Click2Learn and later at LogicBay, to work on a wide range of digital products. Since 2008, he has been part of REDspace, working across front‑end development, analytics, and quality engineering."
+        "markdown": "I'm a Halifax-based technologist with four decades of hands-on computing experience. I've been tinkering with computers since the days when programs loaded from cassette tapes and every pixel felt like magic.\n\nThat early curiosity carried me through the C64, MS-DOS, Windows, and the rise of the web, leading into a career spent building and improving digital experiences. My path blends technical depth with a socio-technical perspective, shaped by my studies in Sociology & Anthropology and Science, Technology & Society at Mount Allison University.\n\nAfter completing an honors diploma in Applied Information Technology, I moved into teaching and then into front-end development. I contributed to early e-learning platforms at Click2Learn and later joined LogicBay to work on a wide range of digital products. Since 2008, I've been part of REDspace, working across front-end development, analytics, and quality engineering."
       }
     },
     {
@@ -83,11 +83,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-09T01:28:54.867Z",
+  "updatedAt": "2026-12-09T01:35:52.638Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-09T01:28:54.867Z",
+    "created": "2026-12-09T01:35:52.638Z",
     "verificationMethod": "did:web:linesc.github.io:cwl-webring#key-1",
-    "signatureValue": "ucuByHkzQElWoMF6onQ7i_xfTIENSeFiojodJWSWD__xsf1hpvT0e__Ea32VaMJSs9aRWy6-onZdbm3nnFkbBQ"
+    "signatureValue": "fmYs0-9WA6oXJQp6ED-K2fTI2Te5u-Jb3hOGoVqAzb4c_I5Gc1wXRaxx-di42MdOAsF4YchYwOEGYQX4-RoUBA"
   }
 }
